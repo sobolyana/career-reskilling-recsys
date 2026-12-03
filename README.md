@@ -7,17 +7,16 @@
 ## Структура репозиторію
 
 ```text
-├── notebooks/
-│   ├── 01_data_and_samples.ipynb       # Підготовка вибірок і групування Union-Find (п. 1.3, 3.1.1)
-│   ├── 02_labeling_and_kappa.ipynb     # Розмітка Gemini v3 і каппа Коена (п. 3.1.2)
-│   ├── 03_models_comparison.ipynb      # Донавчання й порівняння 8 нейромереж, бутстреп (п. 3.2)
-│   └── 04_pareto_and_evaluation.ipynb  # Підбір α, θ, δ (Парето + NSGA-II) і порівняння A–D (п. 3.3–3.4)
+├── src/
+│   ├── 01_data_and_samples.py          # Підготовка вибірок і групування Union-Find (п. 1.3, 3.1.1)
+│   ├── 02_labeling_and_kappa.py        # Розмітка Gemini v3 і каппа Коена (п. 3.1.2)
+│   ├── 03_models_comparison.py         # Донавчання й порівняння 8 нейромереж, бутстреп (п. 3.2)
+│   └── 04_pareto_and_evaluation.py     # Підбір α, θ, δ (Парето + NSGA-II) і порівняння A–D (п. 3.3–3.4)
 ├── data/
 │   ├── labeled/                        # Розмічені вручну та автоматично вибірки
 │   └── results/                        # Зведені таблиці результатів експериментів
 ├── figures/                            # Графіки результатів
-├── requirements.txt
-└── .gitignore
+└── requirements.txt
 ```
 
 ## Вихідні дані (Kaggle)
@@ -32,7 +31,7 @@
 pip install -r requirements.txt
 ```
 
-Для запуску розмітки в `02_labeling_and_kappa.ipynb` задайте ключ API через змінну середовища:
+Для запуску розмітки в `src/02_labeling_and_kappa.py` задайте ключ API через змінну середовища:
 ```bash
 export GEMINI_API_KEY="your_key_here"
 ```
