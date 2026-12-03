@@ -1,0 +1,22 @@
+{
+  "front_sizes": {
+    "theta": 48,
+    "delta": 18,
+    "alpha": 10
+  },
+  "alpha_on_front": [
+    0.3,
+    0.35,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.65,
+    0.8,
+    0.9
+  ],
+  "nsga6_solutions": 150,
+  "nsga6_theta_on_front": 0.3,
+  "nsga6_delta_on_front": 0.36666666666666664
+}

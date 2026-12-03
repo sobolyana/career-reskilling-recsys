@@ -1,0 +1,26 @@
+{
+  "A": {
+    "model": "MiniLM",
+    "alpha": 0.7,
+    "theta": 0.7,
+    "delta": 0.45
+  },
+  "B": {
+    "model": "MiniLM",
+    "alpha": 0.5,
+    "theta": 0.839,
+    "delta": 0.59
+  },
+  "C": {
+    "model": "cross_ft",
+    "alpha": 0.7,
+    "theta": 0.7,
+    "delta": 0.45
+  },
+  "D": {
+    "model": "cross_ft",
+    "alpha": 0.5,
+    "theta": 0.627,
+    "delta": 0.59
+  }
+}

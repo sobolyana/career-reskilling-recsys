@@ -1,0 +1,151 @@
+№,split,freq,band,skill,n_vac,course_idx,rank,sim
+161,tuning,рідкісна,0.60+,Mechatronics Engineering,4,2726,1,0.6026619
+162,control,рідкісна,0.60+,Microbiology,3,2401,1,0.65577793
+163,tuning,часта,0.60+,Sales Forecasting,24,588,1,0.7644949
+164,control,рідкісна,0.60+,Fire Safety,4,2798,1,0.6260997
+165,control,рідкісна,0.60+,Proposal Development,9,2070,1,0.6303903
+166,control,рідкісна,0.60+,Project Engineer,6,3179,1,0.62503225
+167,control,рідкісна,0.60+,Data Collection and Analysis,5,3024,1,0.6756126
+168,tuning,часта,0.60+,Banking,24,1677,1,0.6581224
+169,control,часта,0.60+,Spreadsheets,19,802,1,0.6913334
+170,tuning,рідкісна,0.60+,Educational and Professional Development,3,2876,1,0.61958337
+171,tuning,рідкісна,0.60+,Infection Prevention and Control,3,1632,1,0.65237087
+172,tuning,часта,0.60+,Linux,45,3210,1,0.7040806
+173,tuning,рідкісна,0.60+,Encryption,7,1301,1,0.6224543
+174,tuning,рідкісна,0.60+,Engineering Design,6,189,1,0.6427005
+175,tuning,часта,0.60+,Network security,18,2165,1,0.6759071
+176,control,рідкісна,0.60+,Manufacturing Operations Management,3,3363,1,0.6548211
+177,control,рідкісна,0.60+,People Management Experience,3,2263,1,0.6520483
+178,tuning,часта,0.60+,Interpersonal skills,493,2643,1,0.60372275
+179,tuning,рідкісна,0.50-0.60,Task management,4,485,1,0.56256145
+180,tuning,часта,0.60+,Risk Assessments,10,2894,1,0.6162437
+181,tuning,рідкісна,0.50-0.60,Military experience,5,2331,1,0.5342365
+182,tuning,рідкісна,0.60+,Information management,3,688,1,0.6086521
+183,control,рідкісна,0.60+,Project Costing,4,626,1,0.6512753
+184,control,часта,0.50-0.60,Mental Health Support,14,410,1,0.5506946
+185,tuning,рідкісна,0.60+,Environmental Management,6,2976,1,0.68975526
+186,control,часта,0.60+,Databases,17,1011,1,0.6535972
+187,control,рідкісна,0.50-0.60,Technical report writing,5,217,1,0.59597707
+188,control,рідкісна,0.60+,Software Development Life Cycle (SDLC),3,1702,1,0.6273211
+189,tuning,рідкісна,0.50-0.60,Health Assessments,7,465,1,0.5874245
+190,tuning,часта,0.60+,Sales Process,12,250,1,0.6105824
+191,tuning,рідкісна,0.60+,Third Party Audits,3,2297,1,0.65617245
+192,control,часта,0.50-0.60,Networking,72,3349,1,0.5618655
+193,control,рідкісна,0.60+,Pharmaceutical Industry,7,199,1,0.65167063
+194,tuning,часта,0.60+,Teaching Skills,13,1739,1,0.6093401
+195,control,рідкісна,0.60+,Investment accounting,4,1123,1,0.66540784
+196,tuning,часта,0.60+,Writing skills,13,1817,1,0.6943288
+197,tuning,рідкісна,0.60+,Environmental services,4,957,1,0.66488075
+198,control,рідкісна,0.50-0.60,Exercise routines,3,1270,1,0.5120806
+199,tuning,рідкісна,0.50-0.60,Data protection,4,2160,1,0.54430795
+200,tuning,часта,0.60+,Critical thinking,318,3394,1,0.70407057
+201,control,рідкісна,0.60+,Growth Strategy,3,2555,1,0.69699615
+202,tuning,часта,0.60+,Data mining,19,1162,1,0.62167406
+203,tuning,рідкісна,0.50-0.60,Medicine,5,1830,1,0.5352931
+204,tuning,рідкісна,0.60+,Digital health,3,2723,1,0.64163357
+205,tuning,рідкісна,0.50-0.60,Talent management,5,2298,1,0.5113335
+206,tuning,часта,0.50-0.60,Health assessment,13,465,1,0.56721413
+207,tuning,часта,0.60+,Career advancement,18,2168,1,0.62587506
+208,tuning,часта,0.60+,Dental,85,1890,1,0.62894905
+209,control,рідкісна,0.60+,Marketing strategy,6,1490,1,0.72726065
+210,tuning,рідкісна,0.50-0.60,Professional Development Opportunities,4,605,1,0.56787086
+211,control,часта,0.60+,Leadership Skills,97,1875,1,0.67421067
+212,control,рідкісна,0.50-0.60,Safety protocols,8,2090,1,0.56436074
+213,tuning,рідкісна,0.60+,Professional communication,5,3014,1,0.6098698
+214,tuning,часта,0.60+,Meat cooking,15,690,1,0.6219592
+215,tuning,рідкісна,0.60+,Therapeutic Communication,3,3014,1,0.6014615
+216,control,рідкісна,0.60+,Fintech,7,115,1,0.72877264
+217,control,рідкісна,0.60+,Project management skills,9,2715,1,0.76798886
+218,control,часта,0.60+,Business Analysis,46,47,1,0.6418347
+219,control,рідкісна,0.60+,Budgeting software,3,1386,1,0.61996216
+220,tuning,рідкісна,0.50-0.60,Individual Tax,3,3307,1,0.54728854
+221,control,рідкісна,0.60+,Architectural engineering,5,637,1,0.67291534
+222,tuning,часта,0.50-0.60,Optimization,10,392,1,0.5117606
+223,control,часта,0.60+,Mathematics,22,477,1,0.6399831
+224,control,часта,0.60+,Project Management,753,2715,1,0.742784
+225,control,часта,0.60+,Strategic Planning,91,2219,1,0.66008276
+226,control,рідкісна,0.60+,Physical therapy,6,1820,1,0.6244249
+227,control,рідкісна,0.50-0.60,Design Management,5,3239,1,0.5931198
+228,tuning,рідкісна,0.60+,Logistics management,4,3075,1,0.68347394
+229,control,рідкісна,0.60+,External Audit,6,2297,1,0.6494232
+230,control,часта,0.50-0.60,Collaborative teams,12,766,1,0.541879
+231,control,часта,0.60+,Verbal Communication Skills,29,2643,1,0.6342823
+232,tuning,рідкісна,0.50-0.60,Statistical modeling,3,2281,1,0.52239895
+233,control,рідкісна,0.60+,Slack,9,1096,1,0.67086303
+234,control,рідкісна,0.60+,Electronic medical records,9,1141,1,0.6364322
+235,tuning,часта,0.60+,Computer Science,53,1150,1,0.6572802
+236,control,рідкісна,0.60+,Fitness,4,2718,1,0.61994094
+237,tuning,рідкісна,0.60+,Safety awareness,9,2090,1,0.61442965
+238,control,рідкісна,0.60+,Design Skills,4,721,1,0.6628274
+239,control,рідкісна,0.60+,Senior Project Manager,4,219,1,0.62562126
+240,tuning,рідкісна,0.60+,HIV,3,2885,1,0.62289774
+241,tuning,часта,0.60+,Auditing,17,2297,1,0.74722296
+242,tuning,часта,0.60+,Forecasting,76,2406,1,0.6127004
+243,tuning,рідкісна,0.60+,Electronic Health Record (EHR) Systems,3,1141,1,0.66530865
+244,tuning,рідкісна,0.60+,Oral and Written Communication Skills,4,1000,1,0.643262
+245,control,рідкісна,0.50-0.60,Physical education,3,1223,1,0.5795441
+246,tuning,часта,0.60+,Business Management,17,904,1,0.60590684
+247,tuning,часта,0.60+,C++,47,1368,1,0.6317151
+248,control,рідкісна,0.50-0.60,Contract Writing,3,2869,1,0.5446442
+249,control,часта,0.60+,Employee Management,14,485,1,0.6456687
+250,tuning,рідкісна,0.60+,Workplace Safety,8,2090,1,0.6023619
+251,control,рідкісна,0.60+,Sales Presentation,3,3061,1,0.62866753
+252,tuning,часта,0.60+,Safety management,64,2090,1,0.6228278
+253,tuning,часта,0.50-0.60,Clinical assessment,12,465,1,0.5151511
+254,tuning,часта,0.60+,Interviewing,27,3207,1,0.6181948
+255,control,рідкісна,0.60+,UNIX/Linux,6,3210,1,0.7278447
+256,tuning,рідкісна,0.60+,Business Operations,3,3363,1,0.636574
+257,tuning,часта,0.60+,Strong Communication Skills,30,766,1,0.6138192
+258,control,часта,0.60+,ERP Systems,45,1074,1,0.7658179
+259,tuning,часта,0.60+,Communication skills,821,662,1,0.6679882
+260,tuning,часта,0.60+,Tax Audits,11,2297,1,0.60805565
+261,control,рідкісна,0.60+,Intercompany Accounting,4,2111,1,0.60839176
+262,control,рідкісна,0.60+,LinkedIn Learning,3,3262,1,0.72840667
+263,tuning,часта,0.60+,Software integration,11,3309,1,0.64666283
+264,control,часта,0.60+,Technical Skills,38,217,1,0.6594464
+265,control,часта,0.60+,Financial Planning,26,1640,1,0.76022196
+266,tuning,рідкісна,0.60+,Clinical competencies,4,2986,1,0.6441568
+267,tuning,рідкісна,0.60+,Music Education,8,2871,1,0.6771013
+268,control,рідкісна,0.60+,Bilingual (English and Spanish),4,1924,1,0.6061806
+269,tuning,часта,0.60+,Primary Care,55,1567,1,0.6382044
+270,tuning,часта,0.60+,Public Accounting,12,2111,1,0.6188872
+271,control,рідкісна,0.60+,Home care experience,5,1137,1,0.6543511
+272,tuning,рідкісна,0.50-0.60,Online Onboarding Process,5,3166,1,0.5491066
+273,tuning,часта,0.60+,Physical activity,15,1820,1,0.65708095
+274,control,рідкісна,0.60+,Business Processes,5,1245,1,0.6600764
+275,tuning,часта,0.60+,Career development,22,2168,1,0.7221438
+276,control,рідкісна,0.50-0.60,Construction Methods,7,177,1,0.513441
+277,control,рідкісна,0.50-0.60,Business process reengineering,5,1245,1,0.56417793
+278,control,рідкісна,0.60+,Building Information Modeling (BIM),3,2410,1,0.6439123
+279,control,часта,0.60+,Communications,20,3167,1,0.6212028
+280,tuning,рідкісна,0.60+,Curriculum,5,2105,1,0.6078692
+281,tuning,рідкісна,0.60+,Disaster Recovery,4,758,1,0.64285874
+282,control,рідкісна,0.60+,Database,6,2812,1,0.6661916
+283,tuning,рідкісна,0.60+,Process Validation,7,1832,1,0.6831875
+284,control,часта,0.60+,Professionalism,71,605,1,0.6443303
+285,tuning,часта,0.60+,Data Structures,15,3292,1,0.74777865
+286,tuning,часта,0.60+,Critical thinking skills,27,3394,1,0.7765963
+287,tuning,рідкісна,0.60+,Trauma Care,8,2202,1,0.6005582
+288,control,часта,0.60+,Sustainability,21,2899,1,0.65169257
+289,control,рідкісна,0.60+,Marketing Strategies,3,1490,1,0.68795353
+290,control,часта,0.60+,SQL,72,3181,1,0.61550903
+291,control,часта,0.60+,Cost Management,25,388,1,0.6057234
+292,control,рідкісна,0.60+,Capital Projects,4,308,1,0.6213568
+293,tuning,рідкісна,0.60+,Budget Control,7,3150,1,0.60011464
+294,control,часта,0.50-0.60,Competitive Salary,26,923,1,0.50447947
+295,control,рідкісна,0.50-0.60,Hotel operations,3,144,1,0.59750956
+296,tuning,рідкісна,0.50-0.60,Nursing home experience,3,1137,1,0.5617535
+297,control,рідкісна,0.60+,Business case development,4,1063,1,0.62686884
+298,control,часта,0.60+,Excellent communication skills,18,662,1,0.6127758
+299,control,рідкісна,0.60+,Project Management Professional (PMP),7,2902,1,0.64589894
+300,tuning,часта,0.60+,Human Resources Management,23,2131,1,0.72579265
+301,control,рідкісна,0.60+,Public accounting experience,4,2111,1,0.64670837
+302,control,часта,0.60+,Construction Management,106,609,1,0.7409677
+303,control,рідкісна,0.60+,Docker,4,3153,1,0.62335104
+304,tuning,часта,0.60+,Test Automation,10,1972,1,0.6619469
+305,tuning,рідкісна,0.60+,Shell scripting,6,1758,1,0.6987149
+306,control,рідкісна,0.50-0.60,Retail Manager Experience,3,1173,1,0.519638
+307,tuning,часта,0.50-0.60,EvidenceBased Practices,17,1955,1,0.57021093
+308,control,часта,0.60+,Financial Accounting,14,2753,1,0.7656203
+309,control,часта,0.60+,Accounting Principles,23,2111,1,0.7227122
+310,control,часта,0.50-0.60,Sales Reporting,10,588,1,0.5644369

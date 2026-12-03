@@ -1,0 +1,1536 @@
+pair_id,req_idx,skill_idx,requirement,skill,depth,stratum_r,y
+10035,2597,406382,Advanced technology,Using Technology,51_200,часта,0
+10036,4872,4253,Clinics,Clinic,1_10,часта,1
+10038,4872,225520,Clinics,Community health clinics,11_50,часта,1
+10039,4872,188376,Clinics,Independent Clinics,11_50,часта,0
+10061,14222,297744,Inductions,Presenting inductions,1_10,часта,1
+10062,14222,33959,Inductions,Induction and training,1_10,часта,0
+10063,14222,170521,Inductions,Gym Inductions,11_50,часта,1
+10064,14222,189334,Inductions,Induction & EMF,11_50,часта,1
+10065,14222,169674,Inductions,Growth and learning,51_200,часта,0
+10081,3110,64003,Professional relationships,Professional relationship,1_10,часта,1
+10082,3110,226220,Professional relationships,Maintain professional relationships,1_10,часта,1
+10083,3110,305304,Professional relationships,Professional Relationship Skills,11_50,часта,1
+10084,3110,135198,Professional relationships,Establishing and maintaining professional relationships,11_50,часта,1
+10085,3110,226292,Professional relationships,Maintain satisfactory working relationships,51_200,часта,1
+10086,2874,157171,FPGA,FPGA Computing,1_10,часта,1
+10087,2874,157201,FPGA,FPGA designs,1_10,часта,1
+10088,2874,157195,FPGA,FPGA synthesis tool,11_50,часта,0
+10089,2874,195655,FPGA,Intel (Altera) FPGAs,11_50,часта,1
+10090,2874,161243,FPGA,Gaming Systems,51_200,часта,0
+10101,15809,39228,Applied Statistics,Quantitative Statistics,1_10,часта,0
+10102,15809,392,Applied Statistics,Statistics,1_10,часта,0
+10103,15809,38233,Applied Statistics,Descriptive Statistics,11_50,часта,0
+10104,15809,368241,Applied Statistics,Statistics programming,11_50,часта,0
+10105,15809,50759,Applied Statistics,Advanced statistical analysis,51_200,часта,0
+10111,7528,8254,Wagestream,OneStream,1_10,часта,0
+10112,7528,204934,Wagestream,Job Streams,1_10,часта,0
+10113,7528,310174,Wagestream,Project Workstreams,11_50,часта,0
+10114,7528,271818,Wagestream,OT Pay,11_50,часта,0
+10115,7528,371037,Wagestream,Streaming Technology,51_200,часта,0
+10131,11528,333245,Structural Drawings,Review of structural layout drawings,1_10,часта,1
+10132,11528,359629,Structural Drawings,Architectural and Structural Drawings,1_10,часта,1
+10133,11528,359628,Structural Drawings,Architectural and mechanical system drawings,11_50,часта,0
+10134,11528,79368,Structural Drawings,Technical Design Drawings,11_50,часта,0
+10135,11528,233279,Structural Drawings,Mechanical Arrangement Drawings,51_200,часта,0
+10136,4068,85315,RF,RF/Microwave,1_10,часта,1
+10137,4068,6678,RF,RFP,1_10,часта,0
+10138,4068,333820,RF,RF solutions,11_50,часта,1
+10139,4068,11661,RF,RF Design,11_50,часта,1
+10140,4068,18069,RF,Radio Communications,51_200,часта,1
+10151,8854,119904,eClinicalWorks,eCW/eClinicalWorks,1_10,часта,1
+10152,8854,119500,eClinicalWorks,eClinical Works Electronic Medical Record System,1_10,часта,1
+10154,8854,109918,eClinicalWorks,EMReClinicalWorks,11_50,часта,1
+10201,9199,68627,Preventing Medication Errors,Medication Error Prevention,1_10,часта,1
+10202,9199,117509,Preventing Medication Errors,Drug Errors,1_10,часта,0
+10203,9199,68641,Preventing Medication Errors,Medication Oversight,11_50,часта,0
+10204,9199,10854,Preventing Medication Errors,Medication Safety,11_50,часта,1
+10205,9199,326245,Preventing Medication Errors,Bedside medication verification,51_200,часта,1
+10210,8906,106871,Nights and Weekends,Evening or Weekend Work,51_200,часта,1
+10211,11747,278772,Patient Records Management,Patient medical records management,1_10,часта,1
+10212,11747,279065,Patient Records Management,Patient records management skills,1_10,часта,1
+10213,11747,277909,Patient Records Management,Patient care record,11_50,часта,1
+10214,11747,226204,Patient Records Management,Maintain patient records,11_50,часта,1
+10215,11747,49727,Patient Records Management,Electronic patient record,51_200,часта,1
+10221,16379,92360,Circular Economy,Circularity,1_10,часта,1
+10222,16379,264519,Circular Economy,Circular economy industries,1_10,часта,0
+10223,16379,119833,Circular Economy,Economic viability,11_50,часта,0
+10224,16379,66940,Circular Economy,Macroeconomics,11_50,часта,0
+10225,16379,149338,Circular Economy,Financial Landscape,51_200,часта,0
+10231,9020,203154,IT Solutions,IT solution provision,1_10,часта,1
+10232,9020,202495,IT Solutions,IT Controls Solutions,1_10,часта,0
+10233,9020,203143,IT Solutions,IT Solution Architect,11_50,часта,0
+10234,9020,360278,IT Solutions,Solution Providing,11_50,часта,0
+10235,9020,360117,IT Solutions,Solution Alternatives,51_200,часта,0
+10236,9360,2072,Mental Wellbeing,Wellbeing,1_10,часта,1
+10237,9360,238329,Mental Wellbeing,Mental Wellbeing Programme,1_10,часта,1
+10238,9360,286722,Mental Wellbeing,Physical and mental wellbeing support,11_50,часта,1
+10239,9360,31880,Mental Wellbeing,Mental Health and Wellbeing Programs,11_50,часта,1
+10241,17469,81961,Business Transactions,Accounting transactions,1_10,часта,0
+10242,17469,9367,Business Transactions,Transactions,1_10,часта,1
+10243,17469,148732,Business Transactions,Financial/accounting transactions,11_50,часта,0
+10244,17469,396474,Business Transactions,Transactional accounting,11_50,часта,0
+10245,17469,186746,Business Transactions,Corporate transactional matters,51_200,часта,1
+10251,8585,178746,Hiring Process,Hiring interview process,1_10,часта,0
+10252,8585,323073,Hiring Process,Recruiting & Hiring Processes,1_10,часта,1
+10253,8585,402460,Hiring Process,Understanding of candidate recruitment process,11_50,часта,1
+10254,8585,76941,Hiring Process,Recruiting process,11_50,часта,1
+10255,8585,204815,Hiring Process,Job seeking,51_200,часта,0
+10271,14547,9564,Legal Research Databases,Legal Databases,1_10,часта,1
+10272,14547,306719,Legal Research Databases,Proficient in Legal Research Databases,1_10,часта,1
+10273,14547,216694,Legal Research Databases,Legal Document Research,11_50,часта,0
+10274,14547,13231,Legal Research Databases,Legal Research Software,11_50,часта,0
+10275,14547,159550,Legal Research Databases,Full Range of Legal Services,51_200,часта,0
+10276,15641,381036,System Validation,System validations,1_10,часта,1
+10277,15641,380296,System Validation,System Level Validation,1_10,часта,1
+10278,15641,187172,System Validation,Implementation Validation,11_50,часта,0
+10279,15641,83227,System Validation,Validation Support,11_50,часта,0
+10280,15641,19232,System Validation,Software Verification,51_200,часта,0
+10291,12059,126831,Employee Wellbeing,Employee Health and Wellbeing,1_10,часта,1
+10292,12059,237106,Employee Wellbeing,Colleague wellbeing,1_10,часта,1
+10294,12059,313594,Employee Wellbeing,Psychological wellbeing,11_50,часта,1
+10295,12059,45397,Employee Wellbeing,Health and wellbeing support,51_200,часта,1
+10341,2167,91889,Closing,Business closing,1_10,часта,1
+10342,2167,35198,Closing,Closing business,1_10,часта,1
+10343,2167,76194,Closing,Closing opportunities,11_50,часта,1
+10344,2167,215300,Closing,Lead to close,11_50,часта,1
+10345,2167,266441,Closing,Open and close routines,51_200,часта,0
+10356,15624,214346,LCSWC,LCSW/A,1_10,часта,1
+10357,15624,224129,LCSWC,LPC/LCSW,1_10,часта,1
+10361,9175,307716,Brochures,Brochures and Reports,1_10,часта,0
+10362,9175,307715,Brochures,Brochure Production,1_10,часта,1
+10363,9175,120366,Brochures,Distribute brochures,11_50,часта,0
+10364,9175,120756,Brochures,Education conferences,11_50,часта,0
+10365,9175,95992,Brochures,Attending conferences,51_200,часта,0
+10366,13264,50821,Anaphylaxis,Drug Allergies,1_10,часта,0
+10367,13264,370801,Anaphylaxis,Anaphylaxis Training,1_10,часта,1
+10368,13264,84854,Anaphylaxis,Air toxics,11_50,часта,0
+10369,13264,208307,Anaphylaxis,Knowledge of drug allergies,11_50,часта,0
+10370,13264,52890,Anaphylaxis,Adverse Drug Reaction,51_200,часта,0
+10378,153365,270037,Florida Bar Association Membership,Oregon State Bar Membership,11_50,рідкісна,0
+10381,203972,106359,JCT Design & Build Projects,Design/Build project delivery,1_10,рідкісна,1
+10382,203972,137621,JCT Design & Build Projects,DesignBuild project,1_10,рідкісна,1
+10383,203972,308875,JCT Design & Build Projects,Project Designs and Deliverables,11_50,рідкісна,0
+10384,203972,255420,JCT Design & Build Projects,New Construction Design Projects,11_50,рідкісна,0
+10385,203972,310072,JCT Design & Build Projects,Project Structure,51_200,рідкісна,0
+10396,323831,323830,Refreshment setup,Refreshment Service,1_10,рідкісна,1
+10397,323831,323825,Refreshment setup,Refreshers,1_10,рідкісна,0
+10399,323831,329313,Refreshment setup,Basic setup,11_50,рідкісна,0
+10400,323831,193623,Refreshment setup,Installation and Setup,51_200,рідкісна,0
+10401,408994,313449,Vector/CANoe,Boat Transportation,1_10,рідкісна,0
+10402,408994,289879,Vector/CANoe,CANoe CAPL,1_10,рідкісна,1
+10403,408994,5589,Vector/CANoe,Boating,11_50,рідкісна,0
+10404,408994,409011,Vector/CANoe,Vector Mathematics,11_50,рідкісна,0
+10405,408994,47654,Vector/CANoe,Paddleboarding,51_200,рідкісна,0
+10416,157351,202561,Frame damage inspection,Item damage inspection,1_10,рідкісна,0
+10417,157351,157370,Frame damage inspection,Frames Repair,1_10,рідкісна,0
+10418,157351,18690,Frame damage inspection,Damage Assessment,11_50,рідкісна,0
+10419,157351,103595,Frame damage inspection,Defect inspection,11_50,рідкісна,0
+10420,157351,193462,Frame damage inspection,Inspection sheet,51_200,рідкісна,0
+10421,410280,8889,Verbal Redirection,Verbal/written communication,1_10,рідкісна,0
+10422,410280,472,Verbal Redirection,Verbal and Written Communication,1_10,рідкісна,0
+10423,410280,61991,Verbal Redirection,Clear verbal and written communication,11_50,рідкісна,0
+10424,410280,88410,Verbal Redirection,Verbal reporting,11_50,рідкісна,0
+10425,410280,269361,Verbal Redirection,Oral and Written Protocols,51_200,рідкісна,0
+10426,115786,50552,Donor Requirements,Donor Relationships,1_10,рідкісна,0
+10427,115786,115781,Donor Requirements,Donor qualification,1_10,рідкісна,1
+10428,115786,115774,Donor Requirements,Donor Services Management,11_50,рідкісна,0
+10429,115786,115725,Donor Requirements,Donor information,11_50,рідкісна,0
+10430,115786,115711,Donor Requirements,Donor and volunteer management,51_200,рідкісна,0
+10436,354596,334,Simple Linux Utility for Resource Management (SLURM),Resource Management,1_10,рідкісна,0
+10437,354596,23401,Simple Linux Utility for Resource Management (SLURM),SLURM,1_10,рідкісна,1
+10438,354596,356768,Simple Linux Utility for Resource Management (SLURM),Slurry/pad interactions,11_50,рідкісна,0
+10439,354596,330695,Simple Linux Utility for Resource Management (SLURM),Resource Management Plan,11_50,рідкісна,0
+10440,354596,330692,Simple Linux Utility for Resource Management (SLURM),Resource management and evaluation,51_200,рідкісна,0
+10441,189157,189158,Individual Recovery Plan Development,Individual Recovery Plans,1_10,рідкісна,1
+10442,189157,76910,Individual Recovery Plan Development,Recovery Plan,1_10,рідкісна,0
+10443,189157,322939,Individual Recovery Plan Development,Recovery Support Services,11_50,рідкісна,0
+10444,189157,298034,Individual Recovery Plan Development,Business Recovery Planning,11_50,рідкісна,0
+10445,189157,189021,Individual Recovery Plan Development,Individualized Health Care Plans/Emergency Action Plans development,51_200,рідкісна,1
+10446,392134,124528,Timecard processing,Electronic Timecard,1_10,рідкісна,0
+10447,392134,392138,Timecard processing,Timecard Systems,1_10,рідкісна,0
+10448,392134,286163,Timecard processing,Card Processing,11_50,рідкісна,0
+10449,392134,91810,Timecard processing,Credit/debit card processing,11_50,рідкісна,0
+10450,392134,392342,Timecard processing,Timely operations,51_200,рідкісна,0
+10451,229146,40709,Manufacturing Operations Supervision,Manufacturing operations management,1_10,рідкісна,1
+10452,229146,228895,Manufacturing Operations Supervision,Manufacturing assembly personnel supervision,1_10,рідкісна,0
+10453,229146,14442,Manufacturing Operations Supervision,Warehouse Supervision,11_50,рідкісна,0
+10454,229146,229159,Manufacturing Operations Supervision,Manufacturing Personnel Management,11_50,рідкісна,1
+10455,229146,47212,Manufacturing Operations Supervision,Supervision and management,51_200,рідкісна,0
+10461,342155,142429,SAN fabric,Fabric care,1_10,рідкісна,0
+10462,342155,361884,SAN fabric,Special fabrics,1_10,рідкісна,0
+10463,342155,48224,SAN fabric,Fabric Path,11_50,рідкісна,0
+10464,342155,142414,SAN fabric,Fabric Construction,11_50,рідкісна,0
+10465,342155,17232,SAN fabric,Server Side SAN,51_200,рідкісна,1
+10471,279191,215922,Patient rights and holding,Compliance with patient rights,1_10,рідкісна,0
+10472,279191,279193,Patient rights and holding,Patient rights and responsibilities,1_10,рідкісна,0
+10473,279191,279388,Patient rights and holding,Patient's right to make decisions,11_50,рідкісна,0
+10474,279191,92215,Patient rights and holding,Private patients,11_50,рідкісна,0
+10475,279191,31615,Patient rights and holding,Patient Participation,51_200,рідкісна,0
+10486,176293,35077,Hepatic medicine,Hepatobiliary,1_10,рідкісна,0
+10487,176293,176310,Hepatic medicine,Hepatitis Clinic,1_10,рідкісна,0
+10488,176293,407269,Hepatic medicine,UW Medicine Transplant Post Liver,11_50,рідкісна,0
+10489,176293,145583,Hepatic medicine,FDA Approved Medications,11_50,рідкісна,0
+10490,176293,6532,Hepatic medicine,Prescription,51_200,рідкісна,0
+10496,202167,86097,Construction Financial Standards Implementation,Building Construction Standards,1_10,рідкісна,0
+10497,202167,42750,Construction Financial Standards Implementation,Construction Industry Standards,1_10,рідкісна,0
+10498,202167,367208,Construction Financial Standards Implementation,State Construction Standards,11_50,рідкісна,0
+10499,202167,202595,Construction Financial Standards Implementation,Construction Design Management Regulations 2015,11_50,рідкісна,0
+10500,202167,188596,Construction Financial Standards Implementation,Indepth knowledge of construction safety practices regulations and compliance,51_200,рідкісна,0
+10521,26930,39224,Coworker Interaction,Employee Interaction,1_10,рідкісна,1
+10522,26930,90171,Coworker Interaction,Coworker assistance,1_10,рідкісна,0
+10523,26930,405835,Coworker Interaction,User Base Interaction,11_50,рідкісна,0
+10524,26930,376366,Coworker Interaction,Supervisors interaction,11_50,рідкісна,0
+10525,26930,420214,Coworker Interaction,Work Communication,51_200,рідкісна,1
+10536,272751,37323,Change Request (CR),Change Request Management,1_10,рідкісна,1
+10537,272751,100169,Change Request (CR),Change Requests (CR),1_10,рідкісна,1
+10538,272751,328571,Change Request (CR),Request for Change (RFC),11_50,рідкісна,1
+10539,272751,26511,Change Request (CR),Request Management,11_50,рідкісна,0
+10540,272751,216190,Change Request (CR),Leave Request Processing,51_200,рідкісна,0
+10541,102429,149651,DD254s,DD2249,1_10,рідкісна,0
+10542,102429,149606,DD254s,DD1423s,1_10,рідкісна,0
+10543,102429,118364,DD254s,DW6519,11_50,рідкісна,1
+10544,102429,130904,DD254s,DFARS 245,11_50,рідкісна,0
+10545,102429,401826,DD254s,UL9540,51_200,рідкісна,0
+10571,278291,278287,Patient Education Instruction Handouts,Patient Education Documentation,1_10,рідкісна,0
+10572,278291,312537,Patient Education Instruction Handouts,Provide patient education,1_10,рідкісна,0
+10573,278291,105619,Patient Education Instruction Handouts,Patient/Family Instruction,11_50,рідкісна,1
+10574,278291,278252,Patient Education Instruction Handouts,Patient education and followup,11_50,рідкісна,0
+10575,278291,174051,Patient Education Instruction Handouts,Healthcare Provider Education,51_200,рідкісна,0
+10576,335565,174787,Robbery procedures,Criminal procedures,1_10,рідкісна,0
+10577,335565,335564,Robbery procedures,Robbery and theft reporting,1_10,рідкісна,1
+10578,335565,7061,Robbery procedures,Banking procedures,11_50,рідкісна,0
+10579,335565,174786,Robbery procedures,Criminal Procedure Law,11_50,рідкісна,0
+10580,335565,281946,Robbery procedures,Penitentiary,51_200,рідкісна,0
+10611,43718,33158,Training solutions,Training Systems,1_10,рідкісна,0
+10612,43718,310379,Training solutions,Promoting training solutions,1_10,рідкісна,0
+10613,43718,43749,Training solutions,Training Programmes,11_50,рідкісна,1
+10614,43718,161900,Training solutions,Customized training,11_50,рідкісна,1
+10615,43718,243856,Training solutions,ML/training,51_200,рідкісна,0
+10626,329558,129744,Basic parts knowledge,Engineering parts knowledge,1_10,рідкісна,0
+10627,329558,276155,Basic parts knowledge,Parts knowledge and usage,1_10,рідкісна,1
+10628,329558,52102,Basic parts knowledge,Car Parts Knowledge,11_50,рідкісна,1
+10629,329558,86768,Basic parts knowledge,Vehicle Parts Knowledge,11_50,рідкісна,1
+10630,329558,210014,Basic parts knowledge,Knowledge of RV parts and accessories,51_200,рідкісна,1
+10636,319187,139933,Radiographic exams performance,Experience performing radiographic examination with and without contrast media,1_10,рідкісна,1
+10637,319187,74097,Radiographic exams performance,Radiology Examinations,1_10,рідкісна,1
+10638,319187,109205,Radiographic exams performance,Diagnostic medical radiography,11_50,рідкісна,1
+10639,319187,22177,Radiographic exams performance,Radiology Tests,11_50,рідкісна,1
+10640,319187,139936,Radiographic exams performance,Experience performing various exams,51_200,рідкісна,0
+10651,303046,277340,Production Cell Supervision,Cell Processing,1_10,рідкісна,0
+10652,303046,303652,Production Cell Supervision,Production work supervision,1_10,рідкісна,1
+10653,303046,35,Production Cell Supervision,Supervision,11_50,рідкісна,0
+10654,303046,211661,Production Cell Supervision,Laboratory operation supervision,11_50,рідкісна,0
+10655,303046,26411,Production Cell Supervision,Professional Supervision,51_200,рідкісна,0
+10661,376264,30994,Supervision of Paraprofessionals,Paralegal Supervision,1_10,рідкісна,0
+10662,376264,274988,Supervision of Paraprofessionals,Paraeducator Supervision,1_10,рідкісна,1
+10663,376264,56467,Supervision of Paraprofessionals,Practice Supervision,11_50,рідкісна,0
+10664,376264,147957,Supervision of Paraprofessionals,Field Supervisor Supervision,11_50,рідкісна,0
+10665,376264,284771,Supervision of Paraprofessionals,Personnel Supervision and Evaluation,51_200,рідкісна,0
+10671,75804,41389,Liquid Natural Gas (LNG),Liquefied Natural Gas,1_10,рідкісна,1
+10672,75804,220590,Liquid Natural Gas (LNG),Liquefied Natural Gas (LNG) Facility Design,1_10,рідкісна,0
+10673,75804,294420,Liquid Natural Gas (LNG),Power and Natural Gas,11_50,рідкісна,0
+10674,75804,252274,Liquid Natural Gas (LNG),Natural Gas Liquids (NGL) Fractionation,11_50,рідкісна,0
+10675,75804,161455,Liquid Natural Gas (LNG),Gas boiler,51_200,рідкісна,0
+10676,168737,55277,Grid Technologies,Smart Grid,1_10,рідкісна,1
+10677,168737,168730,Grid Technologies,Grid modernization technologies,1_10,рідкісна,1
+10678,168737,168708,Grid Technologies,Grid connection studies,11_50,рідкісна,0
+10679,168737,373220,Grid Technologies,Structural grids,11_50,рідкісна,0
+10680,168737,86717,Grid Technologies,Industrial infrastructure,51_200,рідкісна,0
+10681,89851,181703,Housing applications,Housing opportunities,1_10,рідкісна,0
+10682,89851,1286,Housing applications,Housing Options,1_10,рідкісна,0
+10683,89851,181627,Housing applications,Housing compliance,11_50,рідкісна,0
+10684,89851,46477,Housing applications,Customized Housing,11_50,рідкісна,0
+10685,89851,330063,Housing applications,Residential Installations,51_200,рідкісна,0
+10688,189897,376542,Industrial supervisory experience in melting or manufacturing operations,Supervisory techniques and practices,11_50,рідкісна,0
+10696,291861,24640,Policy and procedure support,Policy and Procedure Management,1_10,рідкісна,0
+10697,291861,1822,Policy and procedure support,Policy and Procedure Development,1_10,рідкісна,0
+10698,291861,291835,Policy and procedure support,Policy and procedure monitoring,11_50,рідкісна,0
+10699,291861,17119,Policy and procedure support,Policy/procedures,11_50,рідкісна,1
+10700,291861,291707,Policy and procedure support,Policies procedures and processes,51_200,рідкісна,1
+10711,235850,341540,Collision Theory,Automotive Collision,1_10,рідкісна,0
+10712,235850,235883,Collision Theory,Collision Estimation,1_10,рідкісна,0
+10713,235850,288117,Collision Theory,Physics Systems,11_50,рідкісна,0
+10715,235850,424228,Collision Theory,1:1 Interactions,51_200,рідкісна,1
+10736,263093,303917,Offering / Product Creation,Product offering expansion,1_10,рідкісна,1
+10737,263093,302671,Offering / Product Creation,Product Creation and Delivery,1_10,рідкісна,0
+10738,263093,13047,Offering / Product Creation,Building products,11_50,рідкісна,1
+10739,263093,263062,Offering / Product Creation,Offering appropriate products and services,11_50,рідкісна,0
+10740,263093,255949,Offering / Product Creation,New Product Strategies,51_200,рідкісна,0
+10751,1294,147838,Fieldwork,Field Related Work,1_10,часта,1
+10752,1294,148074,Fieldwork,Fieldwork skills,1_10,часта,1
+10753,1294,287256,Fieldwork,Physically and Mentally Challenging Fieldwork,11_50,часта,1
+10754,1294,103155,Fieldwork,Field Skills,11_50,часта,0
+10755,1294,148015,Fieldwork,Field Training Program,51_200,часта,1
+10756,10310,22675,Exposure to communicable diseases,Communicable Disease Exposure,1_10,часта,1
+10757,10310,229804,Exposure to communicable diseases,Communicable Diseases Exposure,1_10,часта,1
+10758,10310,12282,Exposure to communicable diseases,Infectious disease exposure,11_50,часта,1
+10759,10310,24167,Exposure to communicable diseases,Communicable Disease Prevention,11_50,часта,0
+10760,10310,31317,Exposure to communicable diseases,Exposure to Hazards,51_200,часта,0
+10766,18589,163323,Generating Leads,Generating business leads,1_10,часта,1
+10767,18589,77793,Generating Leads,Leads Development,1_10,часта,1
+10768,18589,261215,Generating Leads,Nurturing Leads,11_50,часта,0
+10769,18589,215231,Generating Leads,Leads for performance,11_50,часта,1
+10770,18589,255470,Generating Leads,New Customer Identification and Lead Generation,51_200,часта,1
+10771,758,14076,Inventory,Food inventory,1_10,часта,1
+10772,758,199830,Inventory,Inventory database,1_10,часта,0
+10774,758,409770,Inventory,Vendor inventory,11_50,часта,1
+10775,758,199971,Inventory,Inventory restock,51_200,часта,0
+10776,6265,120378,Educational Activities,Educational Community Activities,1_10,часта,1
+10777,6265,35542,Educational Activities,School Activities,1_10,часта,0
+10778,6265,190539,Educational Activities,Coordinates educational activities,11_50,часта,1
+10779,6265,136204,Educational Activities,Evaluation of educational activities,11_50,часта,0
+10780,6265,17984,Educational Activities,Creative activity,51_200,часта,0
+10811,4142,99010,Military Service,Service to Armed Forces,1_10,часта,1
+10812,4142,67734,Military Service,Military Medical Services,1_10,часта,1
+10813,4142,242408,Military Service,Military Service (Preferred),11_50,часта,1
+10814,4142,242314,Military Service,Military Occupation,11_50,часта,0
+10816,12573,112016,Equipment Layout,Electrical equipment layouts,1_10,часта,1
+10817,12573,386873,Equipment Layout,Technology Equipment Layout,1_10,часта,1
+10818,12573,385713,Equipment Layout,Technical Layouts,11_50,часта,0
+10819,12573,23680,Equipment Layout,Construction Layout,11_50,часта,0
+10820,12573,31886,Equipment Layout,Equipment guidelines,51_200,часта,0
+10831,5848,394589,Cost Tracking,Tracking material costs,1_10,часта,1
+10832,5848,308943,Cost Tracking,Projected costs tracking,1_10,часта,1
+10833,5848,315227,Cost Tracking,Purchase Tracking,11_50,часта,0
+10834,5848,327575,Cost Tracking,Repair cost tracking,11_50,часта,1
+10835,5848,887,Cost Tracking,Cost Estimation,51_200,часта,0
+10851,10300,23003,Groovy,XGBoost,1_10,часта,0
+10852,10300,94905,Groovy,Grooving,1_10,часта,0
+10853,10300,25673,Groovy,Twist,11_50,часта,0
+10854,10300,391299,Groovy,Threading and grooving piping,11_50,часта,0
+10855,10300,23583,Groovy,PetFriendly,51_200,часта,1
+10871,8890,49459,Joint Commission Standards,The Joint Commission standards,1_10,часта,1
+10872,8890,390196,Joint Commission Standards,The Joint Commission (TJC) standards,1_10,часта,1
+10873,8890,205067,Joint Commission Standards,Joint Commission for Accreditation of Healthcare Organizations requirements,11_50,часта,1
+10874,8890,205098,Joint Commission Standards,Joint Commission/CMS regulations,11_50,часта,1
+10875,8890,75012,Joint Commission Standards,RCC standards,51_200,часта,0
+10876,1613,83154,Puppet,Valet,1_10,часта,0
+10877,1613,270345,Puppet,Chef/Puppet,1_10,часта,1
+10878,1613,352639,Puppet,Shift Hound,11_50,часта,0
+10880,1613,45959,Puppet,Secretariat,51_200,часта,0
+10881,467,333006,Banking,Banking transactions,1_10,часта,1
+10882,467,333429,Banking,Banking Financials,1_10,часта,1
+10883,467,333468,Banking,Banking Business,11_50,часта,1
+10884,467,332807,Banking,Bank Work,11_50,часта,1
+10896,8994,267445,Operational analysis,Operational Analytics,1_10,часта,1
+10897,8994,47693,Operational analysis,Financial and Operational Analysis,1_10,часта,1
+10898,8994,15010,Operational analysis,Operational Effectiveness,11_50,часта,0
+10899,8994,267350,Operational analysis,Operating Statement Analysis,11_50,часта,0
+10900,8994,267675,Operational analysis,Operational problem resolution,51_200,часта,0
+10906,9437,329742,Networking concepts,Basic networking concepts,1_10,часта,1
+10907,9437,171839,Networking concepts,Hardware and Networking Concepts,1_10,часта,1
+10908,9437,83654,Networking concepts,Networking knowledge,11_50,часта,1
+10909,9437,245430,Networking concepts,Cloud Network Concepts,11_50,часта,1
+10910,9437,238896,Networking concepts,Collaboration and networking,51_200,часта,0
+10911,627,3428,Biology,Cell Biology,1_10,часта,1
+10912,627,32271,Biology,Biological,1_10,часта,1
+10913,627,39337,Biology,Plant Biology,11_50,часта,1
+10914,627,318543,Biology,Biologicallife science,11_50,часта,1
+10915,627,369502,Biology,Animal physiology and anatomy,51_200,часта,1
+10916,13625,86403,New Markets Tax Credits (NMTC),NMC fees,1_10,часта,0
+10917,13625,257465,New Markets Tax Credits (NMTC),NMC Fees Covered,1_10,часта,0
+10918,13625,352150,New Markets Tax Credits (NMTC),Shared National Credits (SNC),11_50,часта,0
+10919,13625,367825,New Markets Tax Credits (NMTC),State tax credits,11_50,часта,0
+10920,13625,382586,New Markets Tax Credits (NMTC),Tax credit subsidized investments,51_200,часта,0
+10966,1868,304147,P&L Management,Budget & P&L Management,1_10,часта,1
+10967,1868,108662,P&L Management,P&L Responsibilities,1_10,часта,1
+10968,1868,89421,P&L Management,H&S Management,11_50,часта,0
+10969,1868,290906,P&L Management,P&L skills,11_50,часта,1
+10970,1868,47212,P&L Management,Supervision and management,51_200,часта,0
+10971,3295,360526,SOP,SOP Establishment,1_10,часта,1
+10972,3295,360597,SOP,SOP review,1_10,часта,1
+10973,3295,54139,SOP,SOP Maintenance,11_50,часта,1
+10974,3295,360580,SOP,SOP/LSOP,11_50,часта,1
+10975,3295,90616,SOP,OBWs/SOPs,51_200,часта,1
+10981,1740,368980,Sterile technique,Sterile Field Technique,1_10,часта,1
+10982,1740,368937,Sterile technique,Sterile and Surgical Techniques,1_10,часта,1
+10983,1740,16367,Sterile technique,Sterile procedures,11_50,часта,1
+10984,1740,368925,Sterile technique,Sterile diagnostic procedures,11_50,часта,0
+10985,1740,369031,Sterile technique,Sterile products compounding,51_200,часта,0
+10996,6558,2320,Product recommendations,Recommendations,1_10,часта,1
+10997,6558,322534,Product recommendations,Recommend Product Solutions,1_10,часта,1
+10998,6558,380472,Product recommendations,System Recommendations,11_50,часта,0
+10999,6558,141998,Product recommendations,Eye care recommendations,11_50,часта,1
+11000,6558,110639,Product recommendations,Cannabis products,51_200,часта,0
+11001,7492,322162,Product Delivery,Receiving product deliveries,1_10,часта,0
+11002,7492,302671,Product Delivery,Product Creation and Delivery,1_10,часта,1
+11003,7492,17222,Product Delivery,Product handling,11_50,часта,0
+11004,7492,10275,Product Delivery,Product Ordering,11_50,часта,0
+11005,7492,37881,Product Delivery,Delivery Methods,51_200,часта,0
+11006,17400,30081,SharePoint Online,SharePoint sites,1_10,часта,1
+11007,17400,77780,SharePoint Online,MS SharePoint Online,1_10,часта,1
+11008,17400,46991,SharePoint Online,SharePoint Administration,11_50,часта,0
+11009,17400,352257,SharePoint Online,Sharepoint knowledge,11_50,часта,1
+11010,17400,25221,SharePoint Online,Online portal access,51_200,часта,0
+11011,14676,161051,Gage R&R,Gage R&R & Bias,1_10,часта,1
+11012,14676,161054,Gage R&R,Gage R&R Reports,1_10,часта,1
+11013,14676,161020,Gage R&R,Gage pins,11_50,часта,0
+11014,14676,161834,Gage R&R,Gauge and equipment development,11_50,часта,0
+11015,14676,51116,Gage R&R,Strain gauges,51_200,часта,0
+11016,10129,228735,Manual therapy,Manual Therapy Techniques,1_10,часта,1
+11017,10129,40756,Manual therapy,Manual and patient handling,1_10,часта,0
+11018,10129,67357,Manual therapy,Manual Procedures,11_50,часта,0
+11019,10129,67324,Manual therapy,Manual,11_50,часта,1
+11020,10129,114741,Manual therapy,Physical Therapy Techniques,51_200,часта,0
+11041,20507,47084,Data centre servers,Data Center Services,1_10,часта,0
+11042,20507,6446,Data centre servers,Data Centers,1_10,часта,0
+11043,20507,100055,Data centre servers,Data Center Platforms,11_50,часта,0
+11044,20507,155150,Data centre servers,Data Center Technology,11_50,часта,1
+11045,20507,155260,Data centre servers,Data Center Infrastructure Management Application,51_200,часта,0
+11051,16628,9107,Real Estate Contracts,Real Estate Transactions,1_10,часта,0
+11052,16628,960,Real Estate Contracts,Contracts,1_10,часта,1
+11053,16628,300150,Real Estate Contracts,Business Contracts,11_50,часта,0
+11054,16628,194604,Real Estate Contracts,contracts/agreements,11_50,часта,0
+11055,16628,253440,Real Estate Contracts,Negotiated Contracts,51_200,часта,0
+11061,7118,136350,Evening and weekend work,Evening and Saturday work,1_10,часта,1
+11062,7118,56051,Evening and weekend work,Weekend and evening work,1_10,часта,1
+11063,7118,340345,Evening and weekend work,Availability for evening and weekend work,11_50,часта,1
+11064,7118,416881,Evening and weekend work,Weekday and weekend work,11_50,часта,0
+11065,7118,352816,Evening and weekend work,Shift Work (Weekdays Weekends and Evenings),51_200,часта,1
+11066,9334,125615,Fire drills,Emergency / fire drills supervision,1_10,часта,1
+11067,9334,150556,Fire drills,Fire drills planning,1_10,часта,1
+11068,9334,101981,Fire drills,Firefighting techniques,11_50,часта,0
+11069,9334,336542,Fire drills,Rotary drills,11_50,часта,0
+11070,9334,116783,Fire drills,Drill Operating,51_200,часта,0
+11076,20309,344246,Planning & Scheduling,Scheduling & Managing,1_10,часта,1
+11077,20309,17731,Planning & Scheduling,Project Planning and Scheduling,1_10,часта,1
+11078,20309,344112,Planning & Scheduling,Scheduling and Budgeting,11_50,часта,0
+11079,20309,98885,Planning & Scheduling,Daily Schedule Planning,11_50,часта,1
+11080,20309,289396,Planning & Scheduling,Planning and Management,51_200,часта,0
+11086,19833,161305,gangways,Ganger,1_10,часта,0
+11087,19833,161304,gangways,Gang boxes,1_10,часта,0
+11088,19833,100591,gangways,Flyway,11_50,часта,0
+11089,19833,161306,gangways,Gang investigations,11_50,часта,0
+11090,19833,133778,gangways,Equipment rounds,51_200,часта,0
+11106,19627,249391,Astronomy,MultiMessenger Astronomy,1_10,часта,1
+11107,19627,97237,Astronomy,ASTRO,1_10,часта,0
+11108,19627,343223,Astronomy,Satellite Observations,11_50,часта,0
+11109,19627,52212,Astronomy,STARS,11_50,часта,0
+11110,19627,245224,Astronomy,Clouds,51_200,часта,0
+11121,20337,32574,Perinatal Care,Antenatal Care,1_10,часта,0
+11122,20337,110346,Perinatal Care,Perinatal,1_10,часта,1
+11123,20337,283287,Perinatal Care,Perinatal Hospice Support,11_50,часта,1
+11124,20337,63416,Perinatal Care,Intrapartum care,11_50,часта,1
+11125,20337,328496,Perinatal Care,Reproductive Care,51_200,часта,0
+11126,137109,18793,Evidence Summary,Evidence Analysis,1_10,рідкісна,0
+11127,137109,137107,Evidence Summary,Evidence Snapshots,1_10,рідкісна,1
+11128,137109,137014,Evidence Summary,Evidence base practice,11_50,рідкісна,1
+11129,137109,345500,Evidence Summary,Audit Evidence,11_50,рідкісна,0
+11130,137109,136863,Evidence Summary,EvidenceBased Methods and Practices,51_200,рідкісна,1
+11141,32293,336445,Rope Access,Rope access training,1_10,рідкісна,1
+11142,32293,409308,Rope Access,Access Ropes (SPRAT),1_10,рідкісна,1
+11143,32293,287384,Rope Access,Physical Requirements for Reaching Bending Stooping Climbing and Lifting,11_50,рідкісна,0
+11144,32293,272883,Rope Access,Overhead structure climbing,11_50,рідкісна,0
+11145,32293,167971,Rope Access,Granting access to locked areas,51_200,рідкісна,0
+11146,244229,12051,Mobile scheduling app,myTime mobile scheduling app,1_10,рідкісна,1
+11147,244229,1576,Mobile scheduling app,Scheduling Software,1_10,рідкісна,0
+11148,244229,421617,Mobile scheduling app,Working Schedules Management,11_50,рідкісна,0
+11149,244229,392522,Mobile scheduling app,Time scheduling,11_50,рідкісна,0
+11150,244229,344032,Mobile scheduling app,Schedule making,51_200,рідкісна,0
+11166,318587,359449,Quote Processing,Software System Quote Engine,1_10,рідкісна,1
+11167,318587,318647,Quote Processing,Quoting and Order Processing,1_10,рідкісна,0
+11168,318587,73259,Quote Processing,Quotation Evaluation,11_50,рідкісна,0
+11169,318587,136148,Quote Processing,Evaluating quotes,11_50,рідкісна,0
+11170,318587,298730,Quote Processing,Price Quotation,51_200,рідкісна,1
+11171,359156,7818,Software interoperability,Interoperability,1_10,рідкісна,1
+11172,359156,363295,Software interoperability,Application interoperability,1_10,рідкісна,1
+11173,359156,164706,Software interoperability,GISCAD Data Interoperability,11_50,рідкісна,1
+11174,359156,234803,Software interoperability,Medical Device Interoperability,11_50,рідкісна,0
+11175,359156,359460,Software interoperability,Software systems implementation,51_200,рідкісна,0
+11191,392730,19381,TISGRABBER,TIG,1_10,рідкісна,0
+11192,392730,135017,TISGRABBER,Esprit,1_10,рідкісна,0
+11193,392730,19068,TISGRABBER,WIP,11_50,рідкісна,0
+11194,392730,101751,TISGRABBER,Weibull++,11_50,рідкісна,0
+11195,392730,15251,TISGRABBER,Pull,51_200,рідкісна,0
+11221,341158,408123,Sales integrity,Values of Integrity,1_10,рідкісна,0
+11222,341158,66871,Sales integrity,Brand Integrity,1_10,рідкісна,0
+11223,341158,43349,Sales integrity,Integrity Checking,11_50,рідкісна,0
+11224,341158,84403,Sales integrity,Integrity for trustworthiness,11_50,рідкісна,0
+11225,341158,28061,Sales integrity,Integrity and Trust,51_200,рідкісна,0
+11241,74977,74980,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,Bilingual (English/Spanish or English/Vietnamese),1_10,рідкісна,0
+11242,74977,9531,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,Bilingual (Spanish and English),1_10,рідкісна,0
+11243,74977,66556,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,Bilingual (English/Spanish/Vietnamese/Chinese),11_50,рідкісна,0
+11244,74977,11959,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,Bilingual (English/French),11_50,рідкісна,0
+11245,74977,320660,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,Bilingual English/Portuguese,51_200,рідкісна,0
+11256,244270,171099,Mobile ultrasound,Handheld Ultrasound,1_10,рідкісна,1
+11257,244270,292678,Mobile ultrasound,Portable Ultrasound Equipment,1_10,рідкісна,1
+11258,244270,401945,Mobile ultrasound,Ultrasound detection,11_50,рідкісна,0
+11259,244270,401938,Mobile ultrasound,Ultrasound Image,11_50,рідкісна,0
+11260,244270,38847,Mobile ultrasound,Ultrasonic,51_200,рідкісна,1
+11266,239011,41224,Merger Conversions,Merger Integration,1_10,рідкісна,0
+11267,239011,24797,Merger Conversions,Merger and Acquisition,1_10,рідкісна,0
+11268,239011,191664,Merger Conversions,Conversions and Upgrades,11_50,рідкісна,0
+11269,239011,10934,Merger Conversions,Mergers & Acquisitions,11_50,рідкісна,0
+11270,239011,85966,Merger Conversions,Conversion Activities,51_200,рідкісна,1
+11276,172819,172820,HCD 115,HCD 122,1_10,рідкісна,0
+11277,172819,172821,HCD 115,HCD 160,1_10,рідкісна,0
+11278,172819,93353,HCD 115,HCC coding,11_50,рідкісна,0
+11280,172819,176507,HCD 115,Hierarchical Condition Categories (HCC),51_200,рідкісна,0
+11281,42615,73641,Project history,Project timeline development,1_10,рідкісна,0
+11282,42615,308591,Project history,Project Case Study,1_10,рідкісна,0
+11284,42615,75756,Project history,Project findings,11_50,рідкісна,0
+11285,42615,75214,Project history,Local Projects,51_200,рідкісна,0
+11296,49868,106954,Personal strengths,Appreciation of others' strengths,1_10,рідкісна,1
+11297,49868,40022,Personal strengths,Strengths,1_10,рідкісна,1
+11298,49868,188853,Personal strengths,Individual ability encouragement,11_50,рідкісна,0
+11299,49868,284098,Personal strengths,Personal excellence,11_50,рідкісна,0
+11300,49868,283965,Personal strengths,Personal communication skills,51_200,рідкісна,0
+11306,121588,121629,Diseasespecific initiatives,DiseaseSpecific Populations,1_10,рідкісна,0
+11307,121588,225442,Diseasespecific initiatives,Community Health Initiatives,1_10,рідкісна,0
+11308,121588,270289,Diseasespecific initiatives,Organizational Initiatives,11_50,рідкісна,0
+11309,121588,78581,Diseasespecific initiatives,Program initiatives,11_50,рідкісна,0
+11310,121588,7891,Diseasespecific initiatives,CDC,51_200,рідкісна,0
+11311,423668,423646,Writing/storytelling,Writing/Reporting,1_10,рідкісна,0
+11312,423668,1018,Writing/storytelling,Storytelling,1_10,рідкісна,1
+11313,423668,370332,Writing/storytelling,Story submission,11_50,рідкісна,0
+11314,423668,406086,Writing/storytelling,User stories writing,11_50,рідкісна,1
+11315,423668,309768,Writing/storytelling,Project reports writing,51_200,рідкісна,1
+11326,224811,66864,Machine Component Design Improvements,Machined Components,1_10,рідкісна,0
+11327,224811,175819,Machine Component Design Improvements,Heavy machinery components design,1_10,рідкісна,1
+11328,224811,302743,Machine Component Design Improvements,Product Design Improvement,11_50,рідкісна,0
+11329,224811,224852,Machine Component Design Improvements,Machine Design Software,11_50,рідкісна,0
+11330,224811,380540,Machine Component Design Improvements,Systems and Equipment Design,51_200,рідкісна,0
+11346,226669,38845,Maintenance of specific sport equipment,Maintenance Equipment,1_10,рідкісна,0
+11347,226669,226554,Maintenance of specific sport equipment,Maintenance equipment maintenance,1_10,рідкісна,0
+11348,226669,95593,Maintenance of specific sport equipment,Preventative Equipment Maintenance,11_50,рідкісна,0
+11349,226669,302888,Maintenance of specific sport equipment,Building equipment maintenance,11_50,рідкісна,0
+11350,226669,133383,Maintenance of specific sport equipment,Equipment Evaluation after Repairs and Maintenance,51_200,рідкісна,0
+11366,123057,105333,Discharge Letter Writing,Patient discharge instructions,1_10,рідкісна,0
+11367,123057,123055,Discharge Letter Writing,discharge instructions provision,1_10,рідкісна,1
+11368,123057,122961,Discharge Letter Writing,Discharge Summary Documentation,11_50,рідкісна,1
+11369,123057,111921,Discharge Letter Writing,Discharge Management,11_50,рідкісна,0
+11370,123057,121227,Discharge Letter Writing,Effective Discharge,51_200,рідкісна,0
+11371,213068,203789,Language: Java,Java/Javascript,1_10,рідкісна,0
+11372,213068,155,Language: Java,Java,1_10,рідкісна,1
+11373,213068,307820,Language: Java,Programming languages (C/C++ Java Python),11_50,рідкісна,1
+11374,213068,17502,Language: Java,Java EE,11_50,рідкісна,1
+11375,213068,358983,Language: Java,Software Development/Programming,51_200,рідкісна,0
+11381,312891,110470,Providing work direction,Employee direction,1_10,рідкісна,1
+11382,312891,422740,Providing work direction,Work related tasks direction,1_10,рідкісна,1
+11383,312891,295347,Providing work direction,Practical direction,11_50,рідкісна,1
+11384,312891,376335,Providing work direction,Supervisor's direction,11_50,рідкісна,0
+11385,312891,247259,Providing work direction,movement to other work locations,51_200,рідкісна,0
+11387,349679,268216,Associate Safety,Operator Safety,1_10,рідкісна,0
+11391,166518,372523,Google Meets,Strong Proficiency with Google Suite and Virtual Meeting Platforms,1_10,рідкісна,1
+11392,166518,166525,Google Meets,Google Partner,1_10,рідкісна,1
+11393,166518,35996,Google Meets,Google Hangouts,11_50,рідкісна,0
+11394,166518,166475,Google Meets,Google/Gmail,11_50,рідкісна,0
+11395,166518,213819,Google Meets,LaunchRelated Meetings,51_200,рідкісна,0
+11396,67934,71595,Qualitative Skills,Qualitative methodology,1_10,рідкісна,1
+11397,67934,71685,Qualitative Skills,Qualitative Assessments,1_10,рідкісна,1
+11398,67934,316471,Qualitative Skills,Qualitative interviews,11_50,рідкісна,0
+11399,67934,316473,Qualitative Skills,Qualitative Methods of Inquiry,11_50,рідкісна,1
+11421,195919,195935,Intensive Intervention,Intensive Residential Treatment,1_10,рідкісна,0
+11422,195919,195934,Intensive Intervention,Intensive Rehab,1_10,рідкісна,0
+11423,195919,199084,Intensive Intervention,Intervention Performance,11_50,рідкісна,0
+11424,195919,110890,Intensive Intervention,Emergency intervention,11_50,рідкісна,0
+11425,195919,89990,Intensive Intervention,Nutrition intervention,51_200,рідкісна,0
+11436,392211,104911,Advance analytics,Advanced Data Analysis,1_10,рідкісна,1
+11437,392211,392032,Advance analytics,Advanced analytics tools learning & implementation,1_10,рідкісна,1
+11438,392211,37841,Advance analytics,RealTime Analytics,11_50,рідкісна,1
+11439,392211,28108,Advance analytics,Prescriptive Analytics,11_50,рідкісна,0
+11440,392211,101790,Advance analytics,Advanced Accounting,51_200,рідкісна,0
+11446,196037,195964,Interaction with Children and Families,Interacting with children,1_10,рідкісна,1
+11447,196037,54785,Interaction with Children and Families,Family Member Interaction,1_10,рідкісна,0
+11448,196037,227442,Interaction with Children and Families,Communication with family members and others,11_50,рідкісна,0
+11449,196037,9494,Interaction with Children and Families,Family Communication,11_50,рідкісна,1
+11450,196037,421836,Interaction with Children and Families,Working with Parents/Families,51_200,рідкісна,0
+11466,33659,167901,Inquisitive nature,Curious Nature,1_10,рідкісна,1
+11486,30255,18312,Registered Mental Health Nurse (RMN),Registered Mental Health Nurse,1_10,рідкісна,1
+11487,30255,324442,Registered Mental Health Nurse (RMN),Registered Nurse (RGN/RMN),1_10,рідкісна,1
+11488,30255,31798,Registered Mental Health Nurse (RMN),Psychiatric Nurse,11_50,рідкісна,1
+11490,30255,71598,Registered Mental Health Nurse (RMN),Qualified Mental Health Professional,51_200,рідкісна,0
+11506,9061,38250,Source Control Management,Source code control,1_10,часта,1
+11507,9061,9788,Source Control Management,Source control,1_10,часта,1
+11508,9061,360881,Source Control Management,Source management tools,11_50,часта,0
+11509,9061,38991,Source Control Management,Management controls,11_50,часта,0
+11510,9061,192795,Source Control Management,Control of Quality Reports,51_200,часта,0
+11516,8957,35696,JSP,JSA,1_10,часта,0
+11517,8957,73065,JSP,CMSP,1_10,часта,0
+11518,8957,57923,JSP,GISP,11_50,часта,0
+11519,8957,25150,JSP,JSA's,11_50,часта,0
+11520,8957,204347,JSP,JNCIPSEC,51_200,часта,0
+11526,15939,40901,Trenching,Trench Digging,1_10,часта,1
+11527,15939,399200,Trenching,Trenches,1_10,часта,1
+11528,15939,266928,Trenching,Open Trenching,11_50,часта,1
+11529,15939,399203,Trenching,Trench Grading and Leveling,11_50,часта,1
+11530,15939,333874,Trenching,Banding,51_200,часта,0
+11531,15942,9199,Medication Errors,Preventing Medication Errors,1_10,часта,1
+11532,15942,117509,Medication Errors,Drug Errors,1_10,часта,1
+11533,15942,9914,Medication Errors,Error correction,11_50,часта,0
+11534,15942,96880,Medication Errors,Prescription of medication,11_50,часта,0
+11535,15942,13414,Medication Errors,Medication refills,51_200,часта,0
+11536,16178,141742,Clinical Externship,Externship placement,1_10,часта,1
+11537,16178,78309,Clinical Externship,Clinical Residency,1_10,часта,0
+11538,16178,64552,Clinical Externship,Clinical internships,11_50,часта,1
+11541,19265,26765,Sustainable practices,Sustainable business practices,1_10,часта,1
+11542,19265,18463,Sustainable practices,Sustainability Practices,1_10,часта,1
+11543,19265,168605,Sustainable practices,Green practices,11_50,часта,1
+11544,19265,34702,Sustainable practices,Sustainability Planning,11_50,часта,1
+11546,11715,160167,Functional Behavior Assessments,Functional Health Assessments,1_10,часта,0
+11547,11715,29769,Functional Behavior Assessments,Functional Behavioral Assessment,1_10,часта,1
+11548,11715,160034,Functional Behavior Assessments,Functional Assessor,11_50,часта,0
+11549,11715,160336,Functional Behavior Assessments,Functional testing procedures,11_50,часта,0
+11550,11715,160140,Functional Behavior Assessments,Functional Imaging,51_200,часта,0
+11551,5664,291551,White Papers,Point Papers/White Papers,1_10,часта,1
+11552,5664,418345,White Papers,White Paper Designs,1_10,часта,1
+11553,5664,205971,White Papers,conference papers,11_50,часта,0
+11554,5664,418361,White Papers,White labeling,11_50,часта,0
+11555,5664,291550,White Papers,Point papers,51_200,часта,0
+11561,5392,1412,Process,Processes,1_10,часта,1
+11562,5392,9481,Process,Procedure,1_10,часта,1
+11563,5392,26153,Process,Testing process,11_50,часта,0
+11564,5392,222790,Process,Logical process,11_50,часта,0
+11565,5392,8585,Process,Hiring Process,51_200,часта,1
+11581,14134,143007,Registrations,Facility Registrations,1_10,часта,1
+11582,14134,409406,Registrations,Vehicle Registrations,1_10,часта,0
+11584,14134,324656,Registrations,Register training,11_50,часта,0
+11591,15533,164891,Glass,Glass installation,1_10,часта,0
+11592,15533,46208,Glass,Glassware,1_10,часта,0
+11593,15533,263,Glass,Windows,11_50,часта,0
+11594,15533,38056,Glass,Eyeglasses,11_50,часта,0
+11595,15533,105132,Glass,Substance,51_200,часта,0
+11601,5486,231068,Material control,Material Controls Techniques,1_10,часта,1
+11602,5486,192837,Material control,Control Materials,1_10,часта,1
+11603,5486,1455,Material control,Materials Management,11_50,часта,0
+11604,5486,65282,Material control,Technical Control,11_50,часта,0
+11605,5486,297938,Material control,Pressure Control,51_200,часта,0
+11632,16955,76704,LGPC,LGPD,1_10,часта,0
+11633,16955,189514,LGPC,COPC,11_50,часта,0
+11634,16955,220737,LGPC,LISAC,11_50,часта,0
+11636,9729,142055,Microscope,Eye Microscope,1_10,часта,0
+11637,9729,240327,Microscope,Microscope images,1_10,часта,0
+11638,9729,178828,Microscope,Histology and microscopic imaging,11_50,часта,0
+11639,9729,378274,Microscope,Surgical microscopes,11_50,часта,1
+11640,9729,2906,Microscope,Metrology,51_200,часта,0
+11646,9604,365321,Performance Goals,Staff performance goals,1_10,часта,1
+11647,9604,284394,Performance Goals,Personal Performance Goals,1_10,часта,1
+11648,9604,185221,Performance Goals,Cost and performance targets,11_50,часта,0
+11649,9604,5839,Performance Goals,Goals,11_50,часта,1
+11650,9604,1099,Performance Goals,Performance,51_200,часта,0
+11661,8298,386405,Technical Program Management,Technical Systems Management,1_10,часта,0
+11662,8298,19136,Technical Program Management,Technical Product Management,1_10,часта,0
+11663,8298,61004,Technical Program Management,Technical Services Management,11_50,часта,0
+11664,8298,359304,Technical Program Management,Software Program Management,11_50,часта,0
+11665,8298,35783,Technical Program Management,Technician Management,51_200,часта,0
+11666,1188,24996,LinkedIn,LinkedIn Profile,1_10,часта,1
+11667,1188,7075,LinkedIn,LinkedIn Learning,1_10,часта,0
+11668,1188,285215,LinkedIn,Career Website,11_50,часта,0
+11669,1188,220383,LinkedIn,LinkedIn Learning Account,11_50,часта,0
+11670,1188,107358,LinkedIn,PayPal,51_200,часта,0
+11671,13983,22085,EPIC medical record platform,EPIC electronic medical record system,1_10,часта,1
+11672,13983,132728,EPIC medical record platform,EPIC healthcare record system,1_10,часта,1
+11673,13983,124027,EPIC medical record platform,Electronic Health Record Systems (EPIC),11_50,часта,1
+11674,13983,132667,EPIC medical record platform,EPIC electronic health record knowledge/experience,11_50,часта,1
+11675,13983,132774,EPIC medical record platform,EPIC Publishing,51_200,часта,0
+11681,13905,6924,CompTIA Network+,CompTIA Security+,1_10,часта,0
+11682,13905,213359,CompTIA Network+,CompTIA Network+ and/or A+,1_10,часта,1
+11683,13905,213426,CompTIA Network+,CompTIA Cybersecurity AnalystCSA,11_50,часта,0
+11685,13905,418535,CompTIA Network+,Wide network,51_200,часта,0
+11687,889,141808,Extra Shift Bonuses,Extra Effort bonuses,1_10,часта,0
+11696,16076,353313,Store standards,Shop standards,1_10,часта,1
+11697,16076,332364,Store standards,Retail Service Standards,1_10,часта,1
+11698,16076,216059,Store standards,Lease standards,11_50,часта,0
+11699,16076,366345,Store standards,Standards for Quality,11_50,часта,0
+11700,16076,24456,Store standards,Cost Standards,51_200,часта,0
+11701,3134,80922,Generally Accepted Accounting Principles (GAAP),US Generally Accepted Accounting Principles (U.S. GAAP),1_10,часта,1
+11702,3134,57375,Generally Accepted Accounting Principles (GAAP),GAAP (Generally Accepted Accounting Principles),1_10,часта,1
+11703,3134,331625,Generally Accepted Accounting Principles (GAAP),Basic Accounting Principles and Practices,11_50,часта,0
+11704,3134,407957,Generally Accepted Accounting Principles (GAAP),Accounting and Finance Principles,11_50,часта,0
+11705,3134,365802,Generally Accepted Accounting Principles (GAAP),Standard Accounting Policies and Procedures,51_200,часта,1
+11716,3307,83550,Content Strategy,Content strategies,1_10,часта,1
+11717,3307,68162,Content Strategy,Media Strategies,1_10,часта,0
+11718,3307,191278,Content Strategy,Information Strategy,11_50,часта,0
+11719,3307,416818,Content Strategy,Web Strategy,11_50,часта,0
+11720,3307,95588,Content Strategy,Operations Strategies,51_200,часта,0
+11721,16008,106326,eBuilder,DesignBuilder,1_10,часта,0
+11722,16008,113092,eBuilder,CareerBuilder,1_10,часта,0
+11723,16008,375641,eBuilder,SuiteBuilder,11_50,часта,0
+11724,16008,119316,eBuilder,eBanking,11_50,часта,0
+11725,16008,29414,eBuilder,Relationship Builder,51_200,часта,0
+11731,13515,397477,Traffic,Transportation/Traffic,1_10,часта,1
+11732,13515,44617,Traffic,Traffic Data,1_10,часта,0
+11733,13515,85618,Traffic,Traffic Logs,11_50,часта,0
+11734,13515,34567,Traffic,Traffic laws,11_50,часта,0
+11741,6049,93267,Workload Prioritization,Prioritize Workload,1_10,часта,1
+11742,6049,109610,Workload Prioritization,Workload management and prioritization,1_10,часта,1
+11743,6049,299733,Workload Prioritization,Prioritize work assignments,11_50,часта,1
+11744,6049,382316,Workload Prioritization,Task prioritization and sizing,11_50,часта,1
+11745,6049,422339,Workload Prioritization,Workpace appropriate to workload,51_200,часта,0
+11746,399,368005,Statistical Analysis,Statistical analysis methodology,1_10,часта,1
+11747,399,15980,Statistical Analysis,Statistical analyses,1_10,часта,1
+11748,399,20700,Statistical Analysis,Statistical Methodology,11_50,часта,0
+11749,399,368098,Statistical Analysis,Statistical data research,11_50,часта,1
+11750,399,51900,Statistical Analysis,Statistical Analysis Plans,51_200,часта,0
+11751,16391,242099,Milieu Management,Milieu Counseling,1_10,часта,0
+11752,16391,390449,Milieu Management,Therapeutic milieu management,1_10,часта,1
+11753,16391,311298,Milieu Management,Bottleneck Management,11_50,часта,0
+11754,16391,71242,Milieu Management,Mechanical Management,11_50,часта,0
+11755,16391,56210,Milieu Management,Floral management,51_200,часта,0
+11756,1972,129165,Safe work practices,Engaging in safe work practices,1_10,часта,1
+11757,1972,90189,Safe work practices,Safe work methods,1_10,часта,1
+11758,1972,340120,Safe work practices,Safe working practices and service standards,11_50,часта,1
+11759,1972,61020,Safe work practices,Safe laboratory practices,11_50,часта,0
+11760,1972,340065,Safe work practices,Safe work and driving environment,51_200,часта,1
+11761,14421,11643,Insurance Planning,Insurance Plans,1_10,часта,1
+11762,14421,5310,Insurance Planning,Insurance Policies,1_10,часта,0
+11763,14421,15399,Insurance Planning,Insurance Programs,11_50,часта,0
+11764,14421,357644,Insurance Planning,Arranging insurance policies,11_50,часта,1
+11765,14421,2283,Insurance Planning,Vehicle Insurance,51_200,часта,0
+11766,9491,148536,Final inspection,Final Packaging Inspection,1_10,часта,1
+11767,9491,30823,Final inspection,Final Quality Assurance,1_10,часта,0
+11768,9491,389433,Final inspection,Test Inspection,11_50,часта,0
+11769,9491,193334,Final inspection,Inspection assessment,11_50,часта,0
+11770,9491,85344,Final inspection,Inspection of parts,51_200,часта,0
+11776,11255,30864,Home installation,Smart home installation,1_10,часта,0
+11777,11255,179704,Home installation,Home Electronics Installation,1_10,часта,1
+11778,11255,29686,Home installation,Furniture Installation,11_50,часта,0
+11779,11255,15962,Home installation,System installation,11_50,часта,0
+11780,11255,17514,Home installation,Installation Management,51_200,часта,0
+11786,12822,19767,Microsoft Dynamics CRM,Microsoft CRM,1_10,часта,1
+11787,12822,173364,Microsoft Dynamics CRM,CRM (Microsoft Dynamics CRM),1_10,часта,1
+11788,12822,240629,Microsoft Dynamics CRM,Microsoft Dynamics SL,11_50,часта,0
+11789,12822,93233,Microsoft Dynamics CRM,Online CRM,11_50,часта,0
+11790,12822,704,Microsoft Dynamics CRM,Customer Relationship Management (CRM),51_200,часта,1
+11791,1907,183929,Hydrology,Hydraulics and Hydrology,1_10,часта,0
+11792,1907,52793,Hydrology,Engineering Hydrology,1_10,часта,1
+11793,1907,183823,Hydrology,Hydraulic and hydrology analysis,11_50,часта,1
+11794,1907,415731,Hydrology,Water Science,11_50,часта,1
+11795,1907,4339,Hydrology,Water,51_200,часта,0
+11806,5742,79896,Electrical knowledge,Knowledge of electricity,1_10,часта,1
+11807,5742,208340,Electrical knowledge,Knowledge of electrical components,1_10,часта,1
+11808,5742,122835,Electrical knowledge,Electrical materials knowledge,11_50,часта,1
+11809,5742,122554,Electrical knowledge,Electrical design knowledge,11_50,часта,0
+11810,5742,8842,Electrical knowledge,Technology knowledge,51_200,часта,0
+11836,13553,350411,Service Cloud,Service Cloud Features,1_10,часта,1
+11837,13553,245221,Service Cloud,Cloud Service Automation,1_10,часта,0
+11838,13553,245223,Service Cloud,Cloud Service Models,11_50,часта,0
+11839,13553,245096,Service Cloud,Cloud Services Operations,11_50,часта,0
+11840,13553,16025,Service Cloud,Cloud hosting,51_200,часта,0
+11861,5616,401553,User Interface Design,UI (User Interface) design,1_10,часта,1
+11862,5616,233797,User Interface Design,Mechanical User Interface Design,1_10,часта,1
+11863,5616,362761,User Interface Design,application usability design,11_50,часта,1
+11864,5616,407317,User Interface Design,UX (User Experience) design,11_50,часта,1
+11865,5616,64575,User Interface Design,User Experience Design (UXD),51_200,часта,0
+11866,7399,246785,5G,Cloud 5G,1_10,часта,0
+11867,7399,415656,5G,5G MEC,1_10,часта,1
+11869,7399,3854,5G,Smart phones,11_50,часта,0
+11870,7399,180877,5G,COVID vaccine/booster,51_200,часта,0
+11891,178734,41553,Hiring & onboarding,Recruiting and Onboarding,1_10,рідкісна,1
+11892,178734,365037,Hiring & onboarding,Staffing and onboarding,1_10,рідкісна,1
+11893,178734,92516,Hiring & onboarding,Onboarding programs,11_50,рідкісна,1
+11894,178734,49229,Hiring & onboarding,Staff onboarding,11_50,рідкісна,0
+11895,178734,214097,Hiring & onboarding,Comprehensive onboarding and training,51_200,рідкісна,0
+11896,119660,39834,Ecommerce Teams,Ecommerce Collaboration,1_10,рідкісна,0
+11897,119660,72528,Ecommerce Teams,Marketing teams,1_10,рідкісна,0
+11898,119660,51178,Ecommerce Teams,Ecommerce Operations,11_50,рідкісна,0
+11899,119660,80675,Ecommerce Teams,Account team,11_50,рідкісна,0
+11900,119660,119630,Ecommerce Teams,Ecommerce channels,51_200,рідкісна,0
+11906,280361,209637,Payroll Procedures Knowledge,Knowledge of payroll principles practices and methods,1_10,рідкісна,1
+11907,280361,26784,Payroll Procedures Knowledge,Payroll Procedures,1_10,рідкісна,1
+11908,280361,280294,Payroll Procedures Knowledge,Payroll Information,11_50,рідкісна,1
+11909,280361,108740,Payroll Procedures Knowledge,Cash handling procedures knowledge,11_50,рідкісна,0
+11910,280361,280324,Payroll Procedures Knowledge,Payroll/personnel systems,51_200,рідкісна,0
+11911,205163,4051,Joint measurements,Measurements,1_10,рідкісна,0
+11912,205163,205101,Joint measurements,Joint diagnostics,1_10,рідкісна,0
+11913,205163,205207,Joint measurements,Joint Reconstruction,11_50,рідкісна,0
+11914,205163,205159,Joint measurements,Joint Investigations,11_50,рідкісна,0
+11915,205163,13705,Joint measurements,Field Measurements,51_200,рідкісна,0
+11916,92039,112275,Heartworm Prevention,Pest prevention,1_10,рідкісна,0
+11917,92039,190632,Heartworm Prevention,Infection control prevention,1_10,рідкісна,0
+11918,92039,298284,Heartworm Prevention,Prevention of Illness,11_50,рідкісна,0
+11919,92039,369716,Heartworm Prevention,Animal euthanasia prevention,11_50,рідкісна,0
+11920,92039,108521,Heartworm Prevention,Environmental and Infection Prevention,51_200,рідкісна,0
+11936,338477,346837,Safely access crawl spaces,Attic/Crawlspaces Access,1_10,рідкісна,1
+11937,338477,178710,Safely access crawl spaces,Crawl Space Encapsulation,1_10,рідкісна,0
+11938,338477,406072,Safely access crawl spaces,User Space Crawlers,11_50,рідкісна,0
+11939,338477,338122,Safely access crawl spaces,Safe access to store areas,11_50,рідкісна,0
+11940,338477,225949,Safely access crawl spaces,Maintaining a safe environment,51_200,рідкісна,0
+11946,344656,179996,School District and County Board of Education Liaison,HomeSchoolCommunity Liaison,1_10,рідкісна,1
+11947,344656,344713,School District and County Board of Education Liaison,School/Higher Education Liaison and Education,1_10,рідкісна,1
+11948,344656,93956,School District and County Board of Education Liaison,School district management,11_50,рідкісна,0
+11949,344656,344661,School District and County Board of Education Liaison,School district leadership,11_50,рідкісна,0
+11950,344656,84196,School District and County Board of Education Liaison,Interagency Liaison,51_200,рідкісна,1
+11971,354487,367474,ASME/ANSI Y14 drafting standards,ANSI Y.14 standards,1_10,рідкісна,1
+11972,354487,354243,ASME/ANSI Y14 drafting standards,ASME Y14.100 engineering drawing practices,1_10,рідкісна,1
+11973,354487,138146,ASME/ANSI Y14 drafting standards,Design and drafting standards,11_50,рідкісна,1
+11974,354487,271276,ASME/ANSI Y14 drafting standards,OSHA and ASME Standards,11_50,рідкісна,0
+11975,354487,354399,ASME/ANSI Y14 drafting standards,ASME Certificate in GD&T ASME 14.52018,51_200,рідкісна,0
+11986,322104,14244,Biamp control systems,Motor control systems,1_10,рідкісна,0
+11987,322104,373444,Biamp control systems,Analog control systems,1_10,рідкісна,0
+11988,322104,33065,Biamp control systems,System Controls,11_50,рідкісна,0
+11989,322104,346765,Biamp control systems,Attitude and Control Systems,11_50,рідкісна,0
+11990,322104,286342,Biamp control systems,Photovoltaic Control Systems,51_200,рідкісна,0
+11997,206800,72405,Kiln and mill operations,Mill operations,1_10,рідкісна,1
+11998,206800,267958,Kiln and mill operations,Operations and Manufacturing,11_50,рідкісна,0
+11999,206800,289836,Kiln and mill operations,Plant and machinery operation,11_50,рідкісна,0
+12000,206800,226393,Kiln and mill operations,Maintenance and plant operations management,51_200,рідкісна,0
+12001,369904,238700,Store display and inventory management,Merchandise and display management,1_10,рідкісна,0
+12002,369904,199941,Store display and inventory management,Inventory presentation and management,1_10,рідкісна,1
+12003,369904,82888,Store display and inventory management,Inventory Control and Management,11_50,рідкісна,0
+12004,369904,269767,Store display and inventory management,Ordering/inventory management,11_50,рідкісна,1
+12005,369904,353630,Store display and inventory management,Showroom/inventory check,51_200,рідкісна,1
+12006,25450,170781,HA,HA/DR,1_10,рідкісна,1
+12007,25450,94143,HA,HA/DRE,1_10,рідкісна,1
+12008,25450,78252,HA,Laughter,11_50,рідкісна,0
+12009,25450,14491,HA,Housing Authority (HA),11_50,рідкісна,1
+12010,25450,170717,HA,HACCP Level 3,51_200,рідкісна,1
+12016,318901,123579,Radiated noise coupling,Electromagnetic field coupling,1_10,рідкісна,0
+12017,318901,257806,Radiated noise coupling,Noise modelling,1_10,рідкісна,0
+12018,318901,123565,Radiated noise coupling,Electromagnetic interference (EMI),11_50,рідкісна,0
+12019,318901,223933,Radiated noise coupling,Low Noise RF Source Design,11_50,рідкісна,0
+12020,318901,257794,Radiated noise coupling,Noise range (50110 dB),51_200,рідкісна,0
+12031,352282,23563,SharePoint (Engage Plus),SharePoint Development,1_10,рідкісна,0
+12032,352282,17400,SharePoint (Engage Plus),SharePoint Online,1_10,рідкісна,1
+12033,352282,352255,SharePoint (Engage Plus),SharePoint Intermediate Level,11_50,рідкісна,1
+12034,352282,352300,SharePoint (Engage Plus),SharePoint site design and development,11_50,рідкісна,1
+12035,352282,30670,SharePoint (Engage Plus),Microsoft Office Suite (PowerPoint Word Excel),51_200,рідкісна,0
+12046,231113,2293,Material Demonstrations,Product Demonstrations,1_10,рідкісна,1
+12047,231113,386842,Material Demonstrations,Technology Demonstration,1_10,рідкісна,1
+12048,231113,3924,Material Demonstrations,Product demonstration,11_50,рідкісна,1
+12049,231113,297677,Material Demonstrations,Presentation/demonstration,11_50,рідкісна,1
+12050,231113,18159,Material Demonstrations,Material preparation,51_200,рідкісна,0
+12066,357692,168037,SOCCCD portal,Grants Portal,1_10,рідкісна,0
+12067,357692,5555,SOCCCD portal,SOC,1_10,рідкісна,0
+12068,357692,99248,SOCCCD portal,SewerCAD,11_50,рідкісна,0
+12069,357692,212764,SOCCCD portal,Landlord portal,11_50,рідкісна,0
+12070,357692,240457,SOCCCD portal,COED,51_200,рідкісна,0
+12076,83821,197207,Internal and External Customer Satisfaction,Internal and external customer contact,1_10,рідкісна,0
+12077,83821,43211,Internal and External Customer Satisfaction,Internal and external customer service,1_10,рідкісна,1
+12078,83821,163696,Internal and External Customer Satisfaction,Customer Outcomes and Satisfaction,11_50,рідкісна,1
+12079,83821,197164,Internal and External Customer Satisfaction,Internal and External Client Relations,11_50,рідкісна,0
+12080,83821,197546,Internal and External Customer Satisfaction,Internal/external performance,51_200,рідкісна,0
+12086,411579,378779,Violence Against Women Reauthorization Act (VAWA) of 2013,Survivors of domestic violence,1_10,рідкісна,0
+12087,411579,395311,Violence Against Women Reauthorization Act (VAWA) of 2013,Trafficking Victims Protection Reauthorization Act (TVPRA) of 2008,1_10,рідкісна,0
+12088,411579,59372,Violence Against Women Reauthorization Act (VAWA) of 2013,Prison Rape Elimination Act (PREA),11_50,рідкісна,0
+12089,411579,96306,Violence Against Women Reauthorization Act (VAWA) of 2013,Child Abuse and Neglect Reporting Act (CANRA),11_50,рідкісна,0
+12090,411579,77935,Violence Against Women Reauthorization Act (VAWA) of 2013,Registered Nurse Practice Act,51_200,рідкісна,0
+12091,277224,277223,Patent Bar Eligible,Patent Bar Admission,1_10,рідкісна,0
+12092,277224,148686,Patent Bar Eligible,DE Bar Eligible,1_10,рідкісна,0
+12095,277224,104204,Patent Bar Eligible,Patentability,51_200,рідкісна,0
+12106,84326,226,Intelligent Automation,Automation,1_10,рідкісна,0
+12107,84326,335614,Intelligent Automation,Robot Automation,1_10,рідкісна,0
+12108,84326,195838,Intelligent Automation,Intelligent Control,11_50,рідкісна,0
+12109,84326,35105,Intelligent Automation,Automation Integration,11_50,рідкісна,0
+12110,84326,16836,Intelligent Automation,Home Automation,51_200,рідкісна,0
+12141,417102,101448,410A & R22 gauges,4100ES,1_10,рідкісна,0
+12142,417102,271924,410A & R22 gauges,Charging Gauges,1_10,рідкісна,1
+12143,417102,161834,410A & R22 gauges,Gauge and equipment development,11_50,рідкісна,0
+12144,417102,161805,410A & R22 gauges,Gauge Design,11_50,рідкісна,0
+12156,218428,218429,Complex information clarification,Complex Information Communication,1_10,рідкісна,0
+12157,218428,41499,Complex information clarification,Complex Information,1_10,рідкісна,0
+12158,218428,218385,Complex information clarification,Complex Issue Explanation,11_50,рідкісна,1
+12159,218428,219026,Complex information clarification,Complex Clinical Information Integration,11_50,рідкісна,0
+12160,218428,217255,Complex information clarification,Complex Technical Communication,51_200,рідкісна,1
+12166,297882,297890,Press Ganey's Hospital Experience Surveys,Press Ganey Survey,1_10,рідкісна,1
+12167,297882,278952,Press Ganey's Hospital Experience Surveys,Patient preference surveys,1_10,рідкісна,0
+12168,297882,134190,Press Ganey's Hospital Experience Surveys,ER experience in a hospital,11_50,рідкісна,0
+12169,297882,36321,Press Ganey's Hospital Experience Surveys,Operating Room (OR) Experience,11_50,рідкісна,0
+12170,297882,296366,Press Ganey's Hospital Experience Surveys,Preferred experience in dialysis specialty,51_200,рідкісна,0
+12171,364970,124805,Staff directing,Directing workers,1_10,рідкісна,1
+12172,364970,124849,Staff directing,Directing field teams and technical staff,1_10,рідкісна,1
+12173,364970,124855,Staff directing,Directing nursing aide and support staff,11_50,рідкісна,1
+12174,364970,1873,Staff directing,Directing,11_50,рідкісна,1
+12175,364970,4384,Staff directing,Staff Recruitment,51_200,рідкісна,0
+12194,76849,410817,Letter of Qualifications,Academic Qualifications,11_50,рідкісна,0
+12195,76849,193329,Letter of Qualifications,Inspection and testing qualifications,51_200,рідкісна,0
+12221,275496,109171,Part Drawing,Engineering part drawings,1_10,рідкісна,1
+12222,275496,275497,Part Drawing,Part Drawings,1_10,рідкісна,1
+12223,275496,53103,Part Drawing,Working Drawings,11_50,рідкісна,0
+12224,275496,24869,Part Drawing,Drawing Reading,11_50,рідкісна,0
+12225,275496,68044,Part Drawing,Mechanical/Electrical Drawings,51_200,рідкісна,0
+12232,114621,33473,Physical Therapy Curriculum,Physical Therapy Program,1_10,рідкісна,0
+12233,114621,242338,Physical Therapy Curriculum,Military Physical Therapy Assessment,11_50,рідкісна,0
+12235,114621,18799,Physical Therapy Curriculum,Training Curriculum,51_200,рідкісна,0
+12236,65304,65305,Clinical resource provision,Clinical Resource Utilization,1_10,рідкісна,0
+12237,65304,261050,Clinical resource provision,Nursing Resource Provision,1_10,рідкісна,1
+12238,65304,68872,Clinical resource provision,Treatment provision,11_50,рідкісна,0
+12239,65304,248831,Clinical resource provision,Clinical services assistance,11_50,рідкісна,0
+12240,65304,2152,Clinical resource provision,Clinical Education,51_200,рідкісна,0
+12241,104813,229050,Facility operation,Manufacturing facility operations,1_10,рідкісна,1
+12242,104813,48146,Facility operation,Facility Equipment Operation,1_10,рідкісна,1
+12243,104813,48153,Facility operation,Facility procedures,11_50,рідкісна,0
+12244,104813,142965,Facility operation,Facility Operations and Maintenance,11_50,рідкісна,1
+12245,104813,97361,Facility operation,Warehouse operation,51_200,рідкісна,0
+12256,1838,79407,KPI Management,KPI Development and Management,1_10,часта,1
+12257,1838,64863,KPI Management,KPI Compliance,1_10,часта,0
+12259,1838,6219,KPI Management,KPI Analysis,11_50,часта,0
+12260,1838,210878,KPI Management,KPI Tracking and Analysis,51_200,часта,1
+12261,1730,73186,CMS,CMS Management,1_10,часта,1
+12262,1730,73188,CMS,CMS 5 Star,1_10,часта,0
+12263,1730,11707,CMS,CMS guidelines,11_50,часта,1
+12264,1730,67346,CMS,CMS Rating,11_50,часта,0
+12265,1730,73458,CMS,CMMS (Computer Maintenance Management Systems),51_200,часта,0
+12271,9602,376869,Supplier Quality Management,Supplier Quality Development,1_10,часта,1
+12272,9602,376806,Supplier Quality Management,Supplier Manufacturing Quality Processes,1_10,часта,1
+12273,9602,376965,Supplier Quality Management,Supplier/Vendor Management,11_50,часта,1
+12274,9602,376790,Supplier Quality Management,Supplier Management Best Practices,11_50,часта,0
+12275,9602,376763,Supplier Quality Management,Supplier Information,51_200,часта,0
+12276,12893,380994,Systems Testing,System Test Solutions,1_10,часта,1
+12277,12893,389394,Systems Testing,Testing systems,1_10,часта,1
+12278,12893,380477,Systems Testing,System regression testing,11_50,часта,1
+12279,12893,62832,Systems Testing,Integrated System Testing,11_50,часта,1
+12280,12893,380897,Systems Testing,Systems Simulation,51_200,часта,0
+12296,10131,300721,Business Plan,Business and marketing plans,1_10,часта,1
+12297,10131,951,Business Plan,Business Planning,1_10,часта,1
+12298,10131,296865,Business Plan,Preparation of business plans,11_50,часта,1
+12299,10131,298351,Business Plan,Business plan creation and management,11_50,часта,1
+12300,10131,298037,Business Plan,Business Proposition,51_200,часта,0
+12306,18744,33651,Adherence to company policies,Adherence to company policies and procedures,1_10,часта,1
+12307,18744,215584,Adherence to company policies,Complying with company policies,1_10,часта,1
+12308,18744,48917,Adherence to company policies,Policies adherence,11_50,часта,1
+12309,18744,82675,Adherence to company policies,Adhering to company policies and procedures,11_50,часта,1
+12310,18744,223213,Adherence to company policies,company policy implementation,51_200,часта,1
+12311,15434,305990,Sailing,Proficiency in monohull/catamaran sailing,1_10,часта,1
+12312,15434,60447,Sailing,SAIL,1_10,часта,1
+12313,15434,313449,Sailing,Boat Transportation,11_50,часта,0
+12315,15434,90210,Sailing,VHF,51_200,часта,0
+12326,6811,223640,LOTO,LOTOs,1_10,часта,1
+12327,6811,223641,LOTO,LOTO training,1_10,часта,1
+12329,6811,144871,LOTO,Faro,11_50,часта,0
+12330,6811,393508,LOTO,Tool inspection (LOTO locks jknife cut knife),51_200,часта,0
+12336,6154,17412,Service Procedures,Service Operations,1_10,часта,0
+12337,6154,351200,Service Procedures,Service team procedure following,1_10,часта,1
+12338,6154,649,Service Procedures,Service,11_50,часта,0
+12339,6154,46682,Service Procedures,Service department,11_50,часта,0
+12340,6154,48153,Service Procedures,Facility procedures,51_200,часта,0
+12356,11481,81814,Academic affiliation,Research affiliation,1_10,часта,0
+12357,11481,76433,Academic affiliation,University Affiliation,1_10,часта,1
+12359,11481,411202,Academic affiliation,Academic Collaborations,11_50,часта,1
+12360,11481,275996,Academic affiliation,Partnerships with academia and research institutions,51_200,часта,1
+12366,1551,29254,Customer Care,Customer Care Line,1_10,часта,1
+12367,1551,164403,Customer Care,Customer Handling,1_10,часта,1
+12368,1551,96212,Customer Care,Customer Calls,11_50,часта,0
+12369,1551,165537,Customer Care,Customer Care Channels,11_50,часта,1
+12370,1551,162202,Customer Care,Customer Testing,51_200,часта,0
+12371,15545,93024,Weekend Rotation,Saturday Rotation,1_10,часта,1
+12372,15545,417000,Weekend Rotation,Weekend Rotations,1_10,часта,1
+12374,15545,44076,Weekend Rotation,Rotating Saturdays,11_50,часта,0
+12375,15545,417075,Weekend Rotation,Weekly call rotation,51_200,часта,0
+12391,9348,46571,CCU RN,CVICU RN,1_10,часта,0
+12393,9348,108050,CCU RN,PCU Registered Nurse,11_50,часта,0
+12394,9348,8145,CCU RN,PCU RN,11_50,часта,0
+12401,6931,62248,NIHSS (stroke scale),NIHS Scale,1_10,часта,1
+12402,6931,251801,NIHSS (stroke scale),National Institutes of Health Strokes Scale (NIHSS),1_10,часта,1
+12403,6931,34634,NIHSS (stroke scale),NIMS,11_50,часта,0
+12404,6931,257212,NIHSS (stroke scale),NIRM standards,11_50,часта,0
+12405,6931,25296,NIHSS (stroke scale),NMLS,51_200,часта,0
+12431,18796,381036,Validations,System validations,1_10,часта,1
+12432,18796,63323,Validations,Validation Studies,1_10,часта,1
+12433,18796,407661,Validations,Validating,11_50,часта,1
+12434,18796,407679,Validations,Validation and verification activities,11_50,часта,1
+12435,18796,407694,Validations,Validation project management,51_200,часта,0
+12441,7005,274276,Paid social,Paid Social Ads,1_10,часта,1
+12442,7005,101797,Paid social,Paid Social Media Advertising,1_10,часта,1
+12443,7005,9994,Paid social,Paid Media,11_50,часта,0
+12444,7005,360914,Paid social,Source to Pay (S2P),11_50,часта,0
+12445,7005,386878,Paid social,Technology for Social Good,51_200,часта,0
+12446,9120,62480,Accidental insurance,Accidental and critical illness insurance,1_10,часта,1
+12447,9120,681,Accidental insurance,Accident Insurance,1_10,часта,1
+12448,9120,43492,Accidental insurance,Insurance Adjusting,11_50,часта,0
+12456,13768,345728,VBScript,Scripting with VBS and PowerShell,1_10,часта,0
+12457,13768,85920,VBScript,VB Scripting,1_10,часта,1
+12458,13768,413805,VBScript,VSB,11_50,часта,0
+12459,13768,90948,VBScript,Video scripts,11_50,часта,0
+12460,13768,83106,VBScript,.NET (C# VB.Net),51_200,часта,0
+12476,14783,8014,Manufacturing Procedures,Manufacturing process,1_10,часта,1
+12477,14783,229323,Manufacturing Procedures,Manufacturing Standard Procedure,1_10,часта,1
+12478,14783,303406,Manufacturing Procedures,Production Procedure,11_50,часта,1
+12479,14783,72864,Manufacturing Procedures,Manufacturing processes and methods,11_50,часта,0
+12480,14783,4360,Manufacturing Procedures,Quality control procedures,51_200,часта,0
+12481,8773,383744,Purchase agreements,Agreements of Purchase and Sale,1_10,часта,1
+12482,8773,340303,Purchase agreements,Sale and purchase agreements,1_10,часта,1
+12483,8773,315144,Purchase agreements,Purchase and Sale Contracts,11_50,часта,1
+12484,8773,315213,Purchase agreements,Purchase power agreements,11_50,часта,0
+12485,8773,315235,Purchase agreements,Purchase requisition management,51_200,часта,0
+12496,12890,189684,Lifts,Industrial Lifts,1_10,часта,0
+12497,12890,219502,Lifts,Lifting loads,1_10,часта,0
+12498,12890,246984,Lifts,Motorized lifts,11_50,часта,1
+12499,12890,14734,Lifts,Aerial lifts,11_50,часта,1
+12500,12890,29275,Lifts,Occasional Lifting,51_200,часта,1
+12506,7449,376874,Supplier Quality,Supplier quality procedures,1_10,часта,1
+12507,7449,376883,Supplier Quality,Supplier Quality Requirements,1_10,часта,1
+12508,7449,376865,Supplier Quality,Supplier Quality & Component Engineering,11_50,часта,1
+12509,7449,376858,Supplier Quality,Supplier Performance Reviews,11_50,часта,0
+12510,7449,376733,Supplier Quality,Supplier development and improvement,51_200,часта,0
+12521,7518,51842,Data analysis software,Statistics Software,1_10,часта,0
+12522,7518,156621,Data analysis software,Data Analysis Programs,1_10,часта,1
+12523,7518,3009,Data analysis software,Statistical Software,11_50,часта,0
+12524,7518,88430,Data analysis software,Numerical analysis software,11_50,часта,0
+12525,7518,155378,Data analysis software,Data Business Analysis,51_200,часта,1
+12531,4611,114769,Observation Skills,Strong Observation Skills,1_10,часта,1
+12532,4611,262088,Observation Skills,Observation ability,1_10,часта,1
+12533,4611,262113,Observation Skills,Observation and response,11_50,часта,1
+12534,4611,262114,Observation Skills,Observation assessment nursing diagnosis counseling and health teaching skills,11_50,часта,1
+12535,4611,6118,Observation Skills,Patient Observation,51_200,часта,1
+12541,2642,83330,Budget Development,Budget development and administration,1_10,часта,1
+12542,2642,304488,Budget Development,Budget development skills,1_10,часта,1
+12543,2642,304435,Budget Development,Budget Formulation and Planning,11_50,часта,1
+12544,2642,17543,Budget Development,Budget creation,11_50,часта,1
+12545,2642,304205,Budget Development,budgeting processes,51_200,часта,1
+12546,16155,329742,Network concepts,Basic networking concepts,1_10,часта,1
+12547,16155,61762,Network concepts,Core networking concepts,1_10,часта,1
+12548,16155,254426,Network concepts,Networking/Network Topology,11_50,часта,1
+12549,16155,254188,Network concepts,Network design principles,11_50,часта,0
+12550,16155,15118,Network concepts,Network Topology,51_200,часта,1
+12551,3700,42603,Tablets,Tablet Use,1_10,часта,1
+12552,3700,64076,Tablets,Tablet Operation,1_10,часта,1
+12553,3700,200947,Tablets,iPad tablets smartphones computers,11_50,часта,0
+12554,3700,79227,Tablets,Computer or tablet,11_50,часта,1
+12555,3700,144168,Tablets,Familiarity with tablets/computers,51_200,часта,1
+12566,13960,219963,Limited Supervision,Limited Outside Supervision,1_10,часта,1
+12567,13960,423110,Limited Supervision,Work Under Limited Supervision,1_10,часта,1
+12568,13960,363036,Limited Supervision,Sped supervision,11_50,часта,0
+12569,13960,52743,Limited Supervision,People Supervision,11_50,часта,0
+12570,13960,241852,Limited Supervision,Midlevel supervision,51_200,часта,0
+12611,5573,99914,Supervisory role,Supervisory/leadership role,1_10,часта,1
+12612,5573,99786,Supervisory role,Supervisory or management role,1_10,часта,1
+12614,5573,99642,Supervisory role,Supervisory personnel,11_50,часта,0
+12616,8355,302732,Product Detail Page Optimization,Product Detail Page (PDP) optimizations,1_10,часта,1
+12617,8355,84375,Product Detail Page Optimization,Product Page Optimization,1_10,часта,1
+12618,8355,134246,Product Detail Page Optimization,Detailed system design,11_50,часта,0
+12619,8355,78136,Product Detail Page Optimization,Layout Optimization,11_50,часта,0
+12620,8355,134056,Product Detail Page Optimization,Detail Parts,51_200,часта,0
+12621,8525,308024,Policies & Procedures,Program Policies and Procedures,1_10,часта,1
+12622,8525,17119,Policies & Procedures,Policy/procedures,1_10,часта,1
+12623,8525,41195,Policies & Procedures,Company Policies & Procedures,11_50,часта,1
+12624,8525,10665,Policies & Procedures,Following policies and procedures,11_50,часта,1
+12625,8525,31171,Policies & Procedures,Facility policies and procedures,51_200,часта,1
+12636,283596,76179,Carrying heavy items,Lifting/Carrying Heavy Objects,1_10,рідкісна,1
+12637,283596,37340,Carrying heavy items,Weight carrying,1_10,рідкісна,1
+12638,283596,27122,Carrying heavy items,Lifting and carrying objects,11_50,рідкісна,1
+12639,283596,219539,Carrying heavy items,Lifting & Moving Heavy Items,11_50,рідкісна,1
+12640,283596,41451,Carrying heavy items,Lifting Heavy Equipment,51_200,рідкісна,0
+12656,135436,94124,Estuarine Habitats,Habitat,1_10,рідкісна,0
+12657,135436,241997,Estuarine Habitats,Coastal wetland habitat management,1_10,рідкісна,0
+12658,135436,252209,Estuarine Habitats,Natural Communities and Habitats,11_50,рідкісна,0
+12659,135436,418123,Estuarine Habitats,Wetland,11_50,рідкісна,1
+12660,135436,419920,Estuarine Habitats,Woodland and Wetland Plant Communities,51_200,рідкісна,0
+12662,397261,74763,Transportation aides,Aides,1_10,рідкісна,0
+12663,397261,224164,Transportation aides,Commuting/travel assistance,11_50,рідкісна,0
+12664,397261,397472,Transportation aides,Transport Company Liaison,11_50,рідкісна,0
+12665,397261,138727,Transportation aides,Executive protection transportation support,51_200,рідкісна,0
+12666,59025,85782,VMotion,V Beam,1_10,рідкісна,0
+12667,59025,412974,VMotion,VMware HA DRS Server/Storage VMotion,1_10,рідкісна,1
+12668,59025,412947,VMotion,VM (Visual Merchandising),11_50,рідкісна,0
+12669,59025,408835,VMotion,VBasic,11_50,рідкісна,0
+12670,59025,413010,VMotion,VMware Software,51_200,рідкісна,1
+12671,330468,4533,Resolution methodologies,Resolution,1_10,рідкісна,0
+12672,330468,63479,Resolution methodologies,Resolution strategies,1_10,рідкісна,1
+12673,330468,84322,Resolution methodologies,System Problem Resolution,11_50,рідкісна,1
+12674,330468,330460,Resolution methodologies,Resolution Planning,11_50,рідкісна,0
+12675,330468,308473,Resolution methodologies,Project and Technical Issue Resolution,51_200,рідкісна,1
+12676,201258,200973,IP video surveillance systems,IP based video systems,1_10,рідкісна,1
+12677,201258,30516,IP video surveillance systems,IP Video,1_10,рідкісна,1
+12678,201258,53669,IP video surveillance systems,Camera surveillance,11_50,рідкісна,0
+12679,201258,291918,IP video surveillance systems,Camera surveillance system,11_50,рідкісна,1
+12680,201258,60337,IP video surveillance systems,Video Conferencing Systems,51_200,рідкісна,0
+12686,94540,969,SCIF maintenance,Facility maintenance,1_10,рідкісна,0
+12687,94540,73710,SCIF maintenance,Maintenance Functions,1_10,рідкісна,0
+12688,94540,73653,SCIF maintenance,Maintenance priorities,11_50,рідкісна,0
+12689,94540,3510,SCIF maintenance,Facilities Maintenance,11_50,рідкісна,0
+12690,94540,72604,SCIF maintenance,CNC maintenance,51_200,рідкісна,0
+12696,393355,168133,Tool Charts,Graphical tools,1_10,рідкісна,0
+12697,393355,81301,Tool Charts,Report Tools,1_10,рідкісна,0
+12698,393355,28400,Tool Charts,Survey tools,11_50,рідкісна,0
+12699,393355,17813,Tool Charts,Engineering Tools,11_50,рідкісна,0
+12700,393355,393456,Tool Charts,Tooling Documentation,51_200,рідкісна,0
+12701,117096,114681,DNS servers,Domain Name System (DNS),1_10,рідкісна,1
+12702,117096,212631,DNS servers,LAN and DNS,1_10,рідкісна,0
+12703,117096,117171,DNS servers,DNS/DHCP/TCP/IP,11_50,рідкісна,1
+12704,117096,346869,DNS servers,Secure Servers,11_50,рідкісна,0
+12705,117096,130562,DNS servers,DHCP DNS RADIUS TACACS,51_200,рідкісна,0
+12706,206081,395387,Cone placement,Traffic signs traffic cones and rumble strips placement,1_10,рідкісна,1
+12707,206081,112279,Cone placement,Pixel placement,1_10,рідкісна,0
+12708,206081,220253,Cone placement,Line placement,11_50,рідкісна,0
+12709,206081,288699,Cone placement,Pipe Placement,11_50,рідкісна,0
+12710,206081,206054,Cone placement,Cone Beam Computed Tomography (CBCT),51_200,рідкісна,0
+12731,317780,316960,Quality systems compliance,Quality Control Compliance,1_10,рідкісна,0
+12732,317780,215446,Quality systems compliance,Comply with Quality System,1_10,рідкісна,1
+12733,317780,39828,Quality systems compliance,Quality Assurance and Compliance,11_50,рідкісна,1
+12734,317780,380610,Quality systems compliance,Systems compliance,11_50,рідкісна,1
+12735,317780,415665,Quality systems compliance,Water quality compliance,51_200,рідкісна,0
+12736,34774,258077,Nonconforming Material,Nonconformity,1_10,рідкісна,1
+12737,34774,258030,Nonconforming Material,Nonconforming material and assemblies,1_10,рідкісна,0
+12738,34774,7419,Nonconforming Material,Nonconformances,11_50,рідкісна,1
+12739,34774,258055,Nonconforming Material,NonConforming Components,11_50,рідкісна,1
+12740,34774,258054,Nonconforming Material,Nonconformance tracking,51_200,рідкісна,0
+12741,237340,40887,Meeting Request/Package,Meeting arrangement,1_10,рідкісна,1
+12742,237340,237291,Meeting Request/Package,Meeting Invites,1_10,рідкісна,1
+12743,237340,1856,Meeting Request/Package,Meetings,11_50,рідкісна,0
+12744,237340,275628,Meeting Request/Package,Participates in meetings,11_50,рідкісна,0
+12745,237340,301101,Meeting Request/Package,Bureau Planning Meetings,51_200,рідкісна,0
+12746,63619,330063,Residential Component,Residential Installations,1_10,рідкісна,0
+12748,63619,330179,Residential Component,Residential Window,11_50,рідкісна,0
+12749,63619,30747,Residential Component,Residential Architecture,11_50,рідкісна,0
+12750,63619,330009,Residential Component,Residential Construction Database,51_200,рідкісна,0
+12751,22770,306562,Administrative ability,Proficient in administrative duties,1_10,рідкісна,1
+12752,22770,394707,Administrative ability,Administrative functioning,1_10,рідкісна,1
+12753,22770,371544,Administrative ability,Strong administration skills,11_50,рідкісна,1
+12754,22770,394978,Administrative ability,Administrative analysis,11_50,рідкісна,0
+12755,22770,263184,Administrative ability,Office administrative procedures,51_200,рідкісна,1
+12766,332983,62701,Revenue Operations & Strategy,Revenue cycle operations,1_10,рідкісна,1
+12767,332983,230232,Revenue Operations & Strategy,Marketing & Revenue Operations,1_10,рідкісна,0
+12768,332983,332996,Revenue Operations & Strategy,Revenue production,11_50,рідкісна,0
+12769,332983,332953,Revenue Operations & Strategy,Revenue initiatives,11_50,рідкісна,0
+12770,332983,227721,Revenue Operations & Strategy,Management of business operations,51_200,рідкісна,0
+12771,298038,255392,Business Prospective,New business prospects,1_10,рідкісна,1
+12772,298038,96632,Business Prospective,Business Scenarios,1_10,рідкісна,0
+12773,298038,133393,Business Prospective,Developing Business Plans,11_50,рідкісна,0
+12774,298038,299953,Business Prospective,Business development opportunities,11_50,рідкісна,0
+12775,298038,51567,Business Prospective,Annual Business Planning,51_200,рідкісна,0
+12801,70223,314576,Public Service Loan Forgiveness Partner,Public Service Student Loan Forgiveness Program,1_10,рідкісна,1
+12802,70223,316361,Public Service Loan Forgiveness Partner,Qualified Employer for Public Service Student Loan Forgiveness Program,1_10,рідкісна,1
+12804,70223,70179,Public Service Loan Forgiveness Partner,Public Service Loan Forgiveness (PSLF) Program Qualified Employer,11_50,рідкісна,0
+12806,59009,344518,Schoolage children,Schoolaged children,1_10,рідкісна,1
+12807,59009,344517,Schoolage children,Schoolaged child care,1_10,рідкісна,0
+12808,59009,120715,Schoolage children,Education/children's services,11_50,рідкісна,0
+12809,59009,267412,Schoolage children,Children teaching,11_50,рідкісна,0
+12810,59009,286056,Schoolage children,Care and protection of school property,51_200,рідкісна,0
+12851,77091,412811,Clinician Wellbeing Program,Vital Work Life Clinician Wellbeing Program,1_10,рідкісна,1
+12852,77091,22925,Clinician Wellbeing Program,Clinician Wellness Program,1_10,рідкісна,1
+12853,77091,35175,Clinician Wellbeing Program,Health & Wellbeing Programs,11_50,рідкісна,0
+12854,77091,31880,Clinician Wellbeing Program,Mental Health and Wellbeing Programs,11_50,рідкісна,0
+12856,200626,362071,Consultant/SpecialistLed Care,Specialists Consultation,1_10,рідкісна,1
+12857,200626,361949,Consultant/SpecialistLed Care,Specialist Care Team,1_10,рідкісна,0
+12858,200626,200624,Consultant/SpecialistLed Care,Consultant Services,11_50,рідкісна,0
+12859,200626,53775,Consultant/SpecialistLed Care,Specialist Services,11_50,рідкісна,1
+12860,200626,234686,Consultant/SpecialistLed Care,Medical Consulting,51_200,рідкісна,1
+12861,399241,68720,Trenchless Construction Methods,Trenchless technology,1_10,рідкісна,1
+12862,399241,399199,Trenchless Construction Methods,Trench compaction,1_10,рідкісна,0
+12863,399241,266928,Trenchless Construction Methods,Open Trenching,11_50,рідкісна,0
+12864,399241,303258,Trenchless Construction Methods,Building construction techniques and methods,11_50,рідкісна,0
+12865,399241,82444,Trenchless Construction Methods,Construction work procedures,51_200,рідкісна,0
+12866,26454,35931,Current Good Manufacturing Practices (cGMP),Current Good Manufacturing Practices,1_10,рідкісна,1
+12867,26454,58108,Current Good Manufacturing Practices (cGMP),Good Manufacturing Practice (cGMP),1_10,рідкісна,1
+12868,26454,12855,Current Good Manufacturing Practices (cGMP),cGMP Regulations,11_50,рідкісна,1
+12869,26454,13252,Current Good Manufacturing Practices (cGMP),Good Manufacturing Practices (GMPs),11_50,рідкісна,1
+12870,26454,229264,Current Good Manufacturing Practices (cGMP),Manufacturing Rampup,51_200,рідкісна,0
+12881,269043,269295,Oracle database 19c,Oracle SQL database,1_10,рідкісна,0
+12882,269043,6507,Oracle database 19c,Oracle Database,1_10,рідкісна,1
+12883,269043,269214,Oracle database 19c,Oracle platform,11_50,рідкісна,0
+12884,269043,269037,Oracle database 19c,Oracle DB Knowledge,11_50,рідкісна,1
+12885,269043,269221,Oracle database 19c,Oracle OCI & OAC,51_200,рідкісна,0
+12891,302750,61530,Building maintenance operations,Building Operations and Maintenance,1_10,рідкісна,1
+12892,302750,27030,Building maintenance operations,Maintenance Operations,1_10,рідкісна,1
+12893,302750,267957,Building maintenance operations,Operations and maintenance services,11_50,рідкісна,1
+12894,302750,302691,Building maintenance operations,Building maintenance and repairs,11_50,рідкісна,1
+12895,302750,226411,Building maintenance operations,Maintenance and repair of buildings equipment and grounds,51_200,рідкісна,1
+12896,224123,224208,LPI,LPTA,1_10,рідкісна,0
+12897,224123,224174,LPI,LPNI,1_10,рідкісна,0
+12898,224123,224315,LPI,LTI integration,11_50,рідкісна,0
+12899,224123,12738,LPI,MPI,11_50,рідкісна,0
+12900,224123,291051,LPI,PMI (Project Management Institute),51_200,рідкісна,0
+12906,219640,37726,Lifts positions pushes and/or transfers patients,Lifting and moving patients,1_10,рідкісна,1
+12907,219640,278725,Lifts positions pushes and/or transfers patients,Patient lifting and transferring,1_10,рідкісна,1
+12908,219640,286533,Lifts positions pushes and/or transfers patients,Physical ability to lift and position patients,11_50,рідкісна,1
+12909,219640,219461,Lifts positions pushes and/or transfers patients,Lifting and Transporting Patients,11_50,рідкісна,1
+12910,219640,219550,Lifts positions pushes and/or transfers patients,Lifting pushing and pulling objects,51_200,рідкісна,0
+12921,286099,16957,Phone call interview,Phone Interview,1_10,рідкісна,1
+12922,286099,113464,Phone call interview,Phone interviewing,1_10,рідкісна,1
+12923,286099,15556,Phone call interview,Telephone answering,11_50,рідкісна,0
+12924,286099,286117,Phone call interview,Phone calls answering,11_50,рідкісна,1
+12925,286099,90639,Phone call interview,Video interviewing,51_200,рідкісна,0
+12936,72882,243087,Minor trauma procedures,Minor Procedures Assistance,1_10,рідкісна,0
+12937,72882,9688,Minor trauma procedures,Minor Surgical Procedures,1_10,рідкісна,1
+12938,72882,243066,Minor trauma procedures,Minor injury risk,11_50,рідкісна,0
+12939,72882,242851,Minor trauma procedures,Minimal trauma,11_50,рідкісна,0
+12940,72882,389142,Minor trauma procedures,Advanced Surgical Skills for Exposure in Trauma,51_200,рідкісна,0
+12961,71117,30539,Prospectus,Prospect Qualification,1_10,рідкісна,0
+12962,71117,311617,Prospectus,Prospect list,1_10,рідкісна,0
+12963,71117,311608,Prospectus,Prospect Lifecycle,11_50,рідкісна,0
+12964,71117,311628,Prospectus,Prospect & Resident Management,11_50,рідкісна,0
+12980,405788,41441,Accredited Case Manager (ACM),Complex Case Management,51_200,рідкісна,0
+12986,363733,363775,Sports and Recreation,Sports & Leisure,1_10,рідкісна,1
+12987,363733,322987,Sports and Recreation,Recreation and Parks,1_10,рідкісна,0
+12988,363733,287056,Sports and Recreation,Physical Fitness and Sports,11_50,рідкісна,1
+12990,363733,363857,Sports and Recreation,Sports programs,51_200,рідкісна,1
+13004,9061,360856,Source Control Management,Source control (Github),lex,часта,1
+13005,1838,2287,KPI Management,KPI,lex,часта,1
+13009,1730,9236,CMS,CMS Standards,lex,часта,0
+13010,1294,272017,Fieldwork,Outdoor Fieldwork,lex,часта,1
+13013,9602,7315,Supplier Quality Management,Supplier Performance Management,lex,часта,0
+13015,8957,205511,JSP,JSP's Requirement Management System,lex,часта,0
+13016,12893,50292,Systems Testing,Testing computer systems,lex,часта,1
+13018,10310,102650,Exposure to communicable diseases,Potential exposure to communicable diseases,lex,часта,1
+13019,15939,399240,Trenching,Trenching/Excavation,lex,часта,1
+13023,15942,426,Medication Errors,Medication Management,lex,часта,0
+13024,1378,28740,Student loan reimbursement,Student loan support,lex,часта,1
+13025,18589,33918,Generating Leads,Clinical Leads,lex,часта,0
+13029,11715,418146,Functional Behavior Assessments,Wetland Functional Assessments,lex,часта,0
+13030,10131,49903,Business Plan,Annual business plan,lex,часта,1
+13033,758,4008,Inventory,Inventory tracking,lex,часта,1
+13034,6265,10119,Educational Activities,Educational,lex,часта,1
+13035,4872,53182,Clinics,Sports clinics,lex,часта,1
+13037,5664,23216,White Papers,Papers,lex,часта,0
+13039,18744,364836,Adherence to company policies,Staff adherence to company policies,lex,часта,1
+13047,6811,291245,LOTO,Pneumatic LOTO,lex,часта,1
+13057,14222,237578,Inductions,Member Inductions,lex,часта,1
+13060,14134,342064,Registrations,SAM Registrations,lex,часта,1
+13063,15533,59340,Glass,Auto Glass,lex,часта,1
+13065,4142,242401,Military Service,Military service member,lex,часта,1
+13067,3679,32627,Common sense,Common Sense Reasoning,lex,часта,1
+13070,3110,305302,Professional relationships,Professional relationships and confidentiality,lex,часта,0
+13071,1551,165614,Customer Care,Customer Care Coordination,lex,часта,1
+13072,5486,231053,Material control,Material cost control,lex,часта,0
+13073,2874,99299,FPGA,FPGA firmware,lex,часта,1
+13076,12573,36819,Equipment Layout,Layout skill,lex,часта,1
+13079,15545,336698,Weekend Rotation,Rotation of day night and weekend shifts,lex,часта,1
+13081,5848,64248,Cost Tracking,Job cost tracking,lex,часта,1
+13091,15809,22500,Applied Statistics,Applied Linguistics,lex,часта,0
+13093,10300,168954,Groovy,Groovy/Grails,lex,часта,1
+13094,9729,240358,Microscope,Microscope use,lex,часта,1
+13099,9604,282443,Performance Goals,Performance and Goals,lex,часта,1
+13100,9348,335329,CCU RN,RN Skills,lex,часта,1
+13105,8890,366343,Joint Commission Standards,Standards of accrediting body (The Joint Commission),lex,часта,1
+13107,6931,257120,NIHSS (stroke scale),NIH Stroke Scale (NIHSS),lex,часта,1
+13108,7528,414155,Wagestream,Wagestream financial health app,lex,часта,1
+13110,1613,196540,Puppet,Continuous integration and delivery tools (e.g. Git Jenkins Puppet etc.),lex,часта,1
+13111,467,7061,Banking,Banking procedures,lex,часта,1
+13114,8298,385990,Technical Program Management,Technical Program Management (TPM),lex,часта,1
+13115,8994,267625,Operational analysis,Operational Intelligence analysis,lex,часта,1
+13119,1188,37869,LinkedIn,LinkedIn Ads,lex,часта,0
+13120,13983,53244,EPIC medical record platform,EPIC medical record,lex,часта,1
+13123,13905,213366,CompTIA Network+,CompTIA A+/Network+,lex,часта,1
+13127,16076,258668,Store standards,Cleanliness and store standards,lex,часта,1
+13128,18796,290174,Validations,Plant Validations,lex,часта,1
+13131,11528,373304,Structural Drawings,Structural steel design drawings,lex,часта,0
+13133,3134,7026,Generally Accepted Accounting Principles (GAAP),Generally Accepted Accounting Principles,lex,часта,1
+13136,4068,33417,RF,RF Components,lex,часта,0
+13139,8854,119499,eClinicalWorks,eClinicalWorks (eCW) electronic health record (EHR) system,lex,часта,1
+13140,7005,55865,Paid social,Paid Social Campaigns,lex,часта,1
+13141,3307,370984,Content Strategy,Strategy knowledge,lex,часта,0
+13144,9437,106,Networking concepts,Networking,lex,часта,1
+13145,627,1274,Biology,Molecular biology,lex,часта,1
+13148,16008,421375,eBuilder,Working knowledge of eBuilder CMS and FMIS,lex,часта,1
+13150,13768,363054,VBScript,Application programming frameworks (APIs JSON PHP VBSCRIPT),lex,часта,1
+13152,13625,25337,New Markets Tax Credits (NMTC),Tax Credits,lex,часта,1
+13156,13515,2602,Traffic,Traffic Control,lex,часта,1
+13163,14783,229369,Manufacturing Procedures,Manufacturing Test Procedures,lex,часта,1
+13166,9199,48782,Preventing Medication Errors,Errors,lex,часта,0
+13168,8773,352309,Purchase agreements,Share Purchase Agreements,lex,часта,0
+13169,8906,422156,Nights and Weekends,Work Nights and Weekends,lex,часта,1
+13170,6049,66,Workload Prioritization,Prioritization,lex,часта,1
+13171,11747,1350,Patient Records Management,Patient Records,lex,часта,1
+13172,399,9620,Statistical Analysis,Statistical Analysis Software,lex,часта,0
+13173,16391,390415,Milieu Management,Therapeutic milieu creation,lex,часта,1
+13175,1972,340127,Safe work practices,Safe work practices usage,lex,часта,1
+13176,14421,289526,Insurance Planning,Planning knowledge,lex,часта,0
+13177,16379,264525,Circular Economy,Circular economy statements,lex,часта,1
+13180,9491,148526,Final inspection,Final QC Inspection Reports,lex,часта,0
+13186,11255,737,Home installation,Home Health,lex,часта,0
+13187,9020,218245,IT Solutions,Complex IT Solutions,lex,часта,1
+13188,9360,24801,Mental Wellbeing,Mental health and wellbeing,lex,часта,1
+13190,17469,216585,Business Transactions,Legal Business Transactions,lex,часта,1
+13192,12890,418243,Lifts,Wheelchair lifts,lex,часта,1
+13193,8585,178778,Hiring Process,Hiring process tracking,lex,часта,0
+13196,7449,376887,Supplier Quality,Supplier Quality Standards,lex,часта,1
+13198,12822,41466,Microsoft Dynamics CRM,Microsoft Dynamics 365 CRM,lex,часта,1
+13199,1907,88773,Hydrology,Hydrology/Hydraulic Studies,lex,часта,1
+13206,1868,290843,P&L Management,P&L ownership and management,lex,часта,1
+13208,3295,48418,SOP,SOP Implementation,lex,часта,1
+13209,14547,9516,Legal Research Databases,Legal Research and Analysis,lex,часта,0
+13211,1740,59484,Sterile technique,Technique,lex,часта,0
+13213,15641,380425,System Validation,System performance validation,lex,часта,1
+13218,6558,8671,Product recommendations,Product,lex,часта,0
+13219,12059,127357,Employee Wellbeing,Employee Wellbeing Hub,lex,часта,0
+13220,7492,302700,Product Delivery,Product Delivery Coordination,lex,часта,0
+13223,5742,114414,Electrical knowledge,Strong electrical skills,lex,часта,1
+13224,4611,372347,Observation Skills,Strong Observation,lex,часта,1
+13226,17400,352283,SharePoint Online,SharePoint Online (SPO),lex,часта,1
+13227,2642,65583,Budget Development,Learning and development budget,lex,часта,0
+13231,14676,337212,Gage R&R,R proficiency,lex,часта,0
+13233,16155,208024,Network concepts,Knowledge of Concepts,lex,часта,0
+13234,10129,437,Manual therapy,Physical Therapy,lex,часта,0
+13236,3700,167368,Tablets,GPS Tablets,lex,часта,0
+13242,13960,220014,Limited Supervision,Limited supervision adaptability,lex,часта,0
+13248,20507,155105,Data centre servers,Data Centre Projects,lex,часта,0
+13254,16628,5872,Real Estate Contracts,Real Estate Development,lex,часта,0
+13257,7118,416971,Evening and weekend work,Weekend/evening work (occasional),lex,часта,1
+13258,13553,66711,Service Cloud,Cloud Service Provider,lex,часта,0
+13261,9334,6925,Fire drills,Fire alarm,lex,часта,0
+13266,5616,3873,User Interface Design,User Experience Design,lex,часта,0
+13272,2167,4867,Closing,Closing skills,lex,часта,1
+13275,5573,376499,Supervisory role,Supervisory or Managerial Role,lex,часта,1
+13276,20309,7778,Planning & Scheduling,Planning and Scheduling,lex,часта,1
+13282,19627,392167,Astronomy,Time Domain Astronomy,lex,часта,1
+13283,7399,415653,5G,5G communications,lex,часта,1
+13286,8355,44246,Product Detail Page Optimization,Product Optimization,lex,часта,1
+13289,20337,110408,Perinatal Care,Perinatal consultation,lex,часта,1
+13290,9175,72601,Brochures,Marketing Brochures,lex,часта,1
+13291,13264,349154,Anaphylaxis,Asthma and Anaphylaxis Training,lex,часта,1
+13292,8525,209700,Policies & Procedures,Knowledge of policies & procedures,lex,часта,1
+13297,153365,188676,Florida Bar Association Membership,Indiana Bar Association Membership,lex,рідкісна,0
+13298,203972,54102,JCT Design & Build Projects,Design and Build Contracts,lex,рідкісна,1
+13302,283596,76229,Carrying heavy items,Lifting and moving heavy items,lex,рідкісна,0
+13303,137109,22530,Evidence Summary,Evidence handling,lex,рідкісна,0
+13309,323831,21500,Refreshment setup,Display setup,lex,рідкісна,0
+13310,178734,178735,Hiring & onboarding,Hiring onboarding and retention,lex,рідкісна,1
+13311,32293,336443,Rope Access,Rope Access Teams,lex,рідкісна,1
+13313,244229,243966,Mobile scheduling app,Mobile App Scheduling,lex,рідкісна,1
+13314,408994,62173,Vector/CANoe,Vector CANape,lex,рідкісна,0
+13319,135436,361248,Estuarine Habitats,Space Habitats,lex,рідкісна,0
+13321,397261,3978,Transportation aides,Transportation Planning,lex,рідкісна,0
+13322,119660,801,Ecommerce Teams,CrossFunctional Teams,lex,рідкісна,0
+13323,157351,46841,Frame damage inspection,Damage Inspection,lex,рідкісна,0
+13324,410280,5252,Verbal Redirection,Verbal instructions,lex,рідкісна,0
+13326,280361,1103,Payroll Procedures Knowledge,Payroll processing,lex,рідкісна,1
+13327,59025,9944,VMotion,Server/Storage VMotion,lex,рідкісна,1
+13328,115786,861,Donor Requirements,Regulatory Requirements,lex,рідкісна,0
+13329,330468,36,Resolution methodologies,Conflict Resolution,lex,рідкісна,0
+13330,318587,2971,Quote Processing,Claims Processing,lex,рідкісна,0
+13332,92039,5751,Heartworm Prevention,Fraud prevention,lex,рідкісна,0
+13334,359156,380792,Software interoperability,Systems interoperability,lex,рідкісна,1
+13335,201258,201257,IP video surveillance systems,IP video security systems,lex,рідкісна,1
+13336,354596,11352,Simple Linux Utility for Resource Management (SLURM),Natural resource management,lex,рідкісна,0
+13341,189157,188919,Individual Recovery Plan Development,Individual care plan development,lex,рідкісна,1
+13342,392134,1103,Timecard processing,Payroll processing,lex,рідкісна,0
+13344,94540,345266,SCIF maintenance,SCIF Environment,lex,рідкісна,0
+13346,229146,103213,Manufacturing Operations Supervision,Field Operations Supervision,lex,рідкісна,0
+13351,393355,4730,Tool Charts,Charts,lex,рідкісна,0
+13352,117096,14279,DNS servers,Dell Servers,lex,рідкісна,0
+13354,342155,5444,SAN fabric,SAN,lex,рідкісна,1
+13357,206081,6799,Cone placement,Placement,lex,рідкісна,0
+13358,344656,313764,School District and County Board of Education Liaison,Board Liaison,lex,рідкісна,1
+13365,317780,12032,Quality systems compliance,Quality Compliance,lex,рідкісна,1
+13366,34774,258088,Nonconforming Material,Nonconforming Material Report/QN,lex,рідкісна,1
+13369,63619,12555,Residential Component,Component Testing,lex,рідкісна,0
+13370,341158,10304,Sales integrity,Professional Integrity,lex,рідкісна,0
+13374,22770,2651,Administrative ability,Administrative work,lex,рідкісна,1
+13376,354487,367742,ASME/ANSI Y14 drafting standards,ANSI/ASME Y14.1,lex,рідкісна,1
+13377,279191,279177,Patient rights and holding,Patient rights understanding,lex,рідкісна,1
+13384,322104,322126,Biamp control systems,Biamp TesiraForte,lex,рідкісна,1
+13386,176293,236951,Hepatic medicine,Medicine knowledge,lex,рідкісна,0
+13389,206800,372174,Kiln and mill operations,Strong Knowledge of OR Operations,lex,рідкісна,0
+13390,202167,81953,Construction Financial Standards Implementation,Construction financial standards,lex,рідкісна,1
+13391,74977,16959,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,English/Spanish bilingual,lex,рідкісна,0
+13394,369904,8064,Store display and inventory management,Inventory management systems,lex,рідкісна,0
+13397,332983,33568,Revenue Operations & Strategy,Revenue Operations,lex,рідкісна,1
+13399,244270,4757,Mobile ultrasound,Mobile Development,lex,рідкісна,0
+13400,298038,71256,Business Prospective,Prospective payment system,lex,рідкісна,0
+13401,25450,93471,HA,Hazard Analysis (HA),lex,рідкісна,1
+13404,318901,19732,Radiated noise coupling,noise barriers,lex,рідкісна,0
+13409,352282,52693,SharePoint (Engage Plus),Engage,lex,рідкісна,0
+13411,239011,23059,Merger Conversions,System Conversions,lex,рідкісна,0
+13417,26930,1303,Coworker Interaction,Client Interaction,lex,рідкісна,0
+13418,42615,90964,Project history,History knowledge,lex,рідкісна,0
+13427,272751,109337,Change Request (CR),Engineering Change Request (ECR),lex,рідкісна,1
+13430,70223,8360,Public Service Loan Forgiveness Partner,Public Service Loan Forgiveness (PSLF),lex,рідкісна,1
+13431,102429,149654,DD254s,DD254s form,lex,рідкісна,1
+13433,357692,10145,SOCCCD portal,Web Portal,lex,рідкісна,0
+13437,83821,197530,Internal and External Customer Satisfaction,Internal/External Customer Needs,lex,рідкісна,0
+13438,121588,9593,Diseasespecific initiatives,Training Initiatives,lex,рідкісна,0
+13440,423668,113676,Writing/storytelling,Strong writing ability,lex,рідкісна,1
+13449,278291,15828,Patient Education Instruction Handouts,Patient Instruction,lex,рідкісна,0
+13450,335565,335566,Robbery procedures,Robbery/Violence Deterrence,lex,рідкісна,0
+13456,224811,373140,Machine Component Design Improvements,Structural component design,lex,рідкісна,0
+13462,411579,12378,Violence Against Women Reauthorization Act (VAWA) of 2013,Women,lex,рідкісна,0
+13463,277224,273468,Patent Bar Eligible,PA Bar Eligible,lex,рідкісна,0
+13466,226669,226221,Maintenance of specific sport equipment,Maintain proficiency with department specific equipment,lex,рідкісна,1
+13468,77091,60261,Clinician Wellbeing Program,Holistic Wellbeing Program,lex,рідкісна,0
+13470,200626,21338,Consultant/SpecialistLed Care,Consultant Psychiatrist,lex,рідкісна,1
+13472,399241,208057,Trenchless Construction Methods,Knowledge of Construction Methods,lex,рідкісна,0
+13476,84326,207362,Intelligent Automation,Knowledge in Automation,lex,рідкісна,1
+13478,26454,35932,Current Good Manufacturing Practices (cGMP),Current Good Manufacturing Practice (cGMP),lex,рідкісна,1
+13480,123057,26179,Discharge Letter Writing,Business letter writing,lex,рідкісна,0
+13482,43718,163526,Training solutions,Customer Product Training Solutions,lex,рідкісна,1
+13485,213068,11804,Language: Java,Language ability,lex,рідкісна,0
+13489,312891,9072,Providing work direction,Work direction,lex,рідкісна,1
+13490,269043,96500,Oracle database 19c,Oracle Database Administration,lex,рідкісна,0
+13495,302750,12803,Building maintenance operations,Operations and maintenance,lex,рідкісна,1
+13496,329558,83686,Basic parts knowledge,Basic automotive parts knowledge,lex,рідкісна,1
+13498,166518,510,Google Meets,Google Suite,lex,рідкісна,0
+13500,224123,224184,LPI,LPI search,lex,рідкісна,1
+13503,67934,4005,Qualitative Skills,Qualitative Research,lex,рідкісна,1
+13505,219640,8691,Lifts positions pushes and/or transfers patients,Transporting patients,lex,рідкісна,1
+13511,195919,2442,Intensive Intervention,Intensive Care,lex,рідкісна,0
+13513,417102,30471,410A & R22 gauges,Bore gauges,lex,рідкісна,0
+13517,303046,328150,Production Cell Supervision,Battery Cell Production,lex,рідкісна,0
+13519,376264,1870,Supervision of Paraprofessionals,Employee Supervision,lex,рідкісна,0
+13523,75804,80546,Liquid Natural Gas (LNG),Renewable Natural Gas,lex,рідкісна,0
+13524,218428,218432,Complex information clarification,Complex Information Processing,lex,рідкісна,0
+13526,286099,16958,Phone call interview,Phone call handling,lex,рідкісна,0
+13530,364970,111218,Staff directing,Directing Support Staff,lex,рідкісна,1
+13534,72882,6455,Minor trauma procedures,Minor procedures,lex,рідкісна,1
+13538,392211,4336,Advance analytics,Predictive Analytics,lex,рідкісна,1
+13540,196037,199178,Interaction with Children and Families,Interviewing Children and Families,lex,рідкісна,1
+13542,168737,11631,Grid Technologies,CloudNative Technologies,lex,рідкісна,0
+13546,89851,1376,Housing applications,Software applications,lex,рідкісна,0
+13551,291861,12574,Policy and procedure support,Policy and Procedure Enforcement,lex,рідкісна,1
+13560,235850,24871,Collision Theory,Probability Theory,lex,рідкісна,0
+13568,30255,12082,Registered Mental Health Nurse (RMN),Home Health Registered Nurse,lex,рідкісна,0
+13572,275496,275448,Part Drawing,Part,lex,рідкісна,0
+13576,114621,50484,Physical Therapy Curriculum,Physical Therapist Curriculum,lex,рідкісна,0
+13578,363733,11317,Sports and Recreation,Sports Coaching,lex,рідкісна,1
+13579,263093,303918,Offering / Product Creation,Product offering implementation,lex,рідкісна,1
+13580,65304,9479,Clinical resource provision,Resource Provision,lex,рідкісна,1
+13581,104813,3312,Facility operation,Operation,lex,рідкісна,0
+13590,9061,413949,Source Control Management,Vulnerable and underserved populations,random,часта,0
+13591,1838,95230,KPI Management,Graphics production,random,часта,0
+13595,1730,234856,CMS,Medical Devices Testing,random,часта,0
+13596,1294,51264,Fieldwork,Store priorities understanding,random,часта,0
+13599,9602,109765,Supplier Quality Management,Apache web server,random,часта,0
+13601,8957,302347,JSP,Produce inventory management,random,часта,0
+13602,12893,305017,Systems Testing,Professionalism in Security,random,часта,0
+13604,10310,176066,Exposure to communicable diseases,Heliophysics,random,часта,0
+13609,15942,112366,Medication Errors,Written conclusions,random,часта,0
+13611,18589,319546,Generating Leads,Radiopharmaceuticals of national significance,random,часта,0
+13613,16178,142655,Clinical Externship,Facilitating safe environment,random,часта,0
+13615,11715,402261,Functional Behavior Assessments,Underground Layout,random,часта,0
+13616,10131,316071,Business Plan,QIDP,random,часта,0
+13619,758,43291,Inventory,Continuous support,random,часта,0
+13623,5664,251429,White Papers,NasoGastric,random,часта,0
+13627,15434,243715,Sailing,Mixergy hot water tank systems,random,часта,0
+13635,6811,223966,LOTO,Lowrate initial production,random,часта,0
+13640,6154,397075,Service Procedures,Translation (Spanish and English),random,часта,0
+13646,14222,125305,Inductions,Embedded System Security Engineering,random,часта,0
+13659,3110,312146,Professional relationships,Proven Ability to Build Champions,random,часта,0
+13660,1551,246523,Customer Care,Mortgage documents,random,часта,0
+13661,5486,313550,Material control,Board review participation,random,часта,0
+13662,2874,65563,FPGA,Transplant coordination,random,часта,0
+13670,5848,56611,Cost Tracking,Waterway Permits,random,часта,0
+13680,15809,213920,Applied Statistics,Comprehensive Resources,random,часта,0
+13682,10300,79443,Groovy,Relationships with general contractors,random,часта,0
+13683,9729,34295,Microscope,Identifying,random,часта,0
+13688,9604,299207,Performance Goals,Primescan,random,часта,0
+13689,9348,282825,CCU RN,Caseload progress,random,часта,0
+13694,8890,9077,Joint Commission Standards,BusinesstoBusiness (B2B),random,часта,1
+13699,1613,284727,Puppet,Personnel Privacy,random,часта,0
+13700,467,227742,Banking,Management of interdisciplinary team,random,часта,0
+13703,8298,256420,Technical Program Management,Next generation NAND devices,random,часта,0
+13704,8994,69688,Operational analysis,Collateral Services,random,часта,0
+13708,1188,174509,LinkedIn,Health History Interviews,random,часта,0
+13709,13983,375055,EPIC medical record platform,American Heart Association (AHA) BLS and ACLS,random,часта,0
+13712,13905,422938,CompTIA Network+,Works in collaboration with Field Sales Executive and vendor representatives,random,часта,0
+13718,18796,306477,Validations,Proficiency with SAP or similar ERP system transactions,random,часта,0
+13721,11528,225423,Structural Drawings,Magnetic field,random,часта,0
+13723,3134,302706,Generally Accepted Accounting Principles (GAAP),Product Demonstrating,random,часта,0
+13729,8854,18091,eClinicalWorks,Thirdparty product sponsors,random,часта,0
+13730,7005,101756,Paid social,Site Due Diligence,random,часта,0
+13735,627,227520,Biology,Manage HR systems,random,часта,0
+13738,16008,378894,eBuilder,Alert Investigations,random,часта,1
+13742,13625,355755,New Markets Tax Credits (NMTC),Six Sigma Green,random,часта,0
+13753,14783,73196,Manufacturing Procedures,Aggression control,random,часта,0
+13758,8773,31299,Purchase agreements,Programming Software,random,часта,0
+13760,6049,155906,Workload Prioritization,Database forensics,random,часта,0
+13761,11747,294965,Patient Records Management,Power System Control,random,часта,0
+13762,399,336327,Statistical Analysis,Room Restocking,random,часта,0
+13763,16391,423188,Milieu Management,Work within a team environment,random,часта,0
+13765,1972,122918,Safe work practices,Disciplinary Action SOPs,random,часта,0
+13767,16379,101465,Circular Economy,Flat File,random,часта,0
+13776,11255,44106,Home installation,Training and onboarding,random,часта,0
+13777,9020,86018,IT Solutions,Traffic hazards,random,часта,0
+13778,9360,280060,Mental Wellbeing,Payor networks,random,часта,0
+13780,17469,70516,Business Transactions,Medical Laws and Regulations,random,часта,0
+13783,12890,183442,Lifts,HVAC system repair,random,часта,0
+13787,7449,359409,Supplier Quality,Architectural Materials Knowledge,random,часта,0
+13789,12822,27756,Microsoft Dynamics CRM,Prelitigation,random,часта,0
+13797,1868,79801,P&L Management,Conceptual Data Modeling,random,часта,0
+13799,3295,12818,SOP,Budget Allocation,random,часта,0
+13800,14547,418197,Legal Research Databases,Wexxar Box Erectors,random,часта,0
+13802,1740,352075,Sterile technique,Shared drives troubleshooting,random,часта,0
+13809,6558,97878,Product recommendations,Game Advisor,random,часта,0
+13810,12059,393747,Employee Wellbeing,Adobe Apps experience (asset),random,часта,0
+13812,7492,352086,Product Delivery,Shared Care Plan,random,часта,0
+13815,5742,87027,Electrical knowledge,Indicators of Compromise (IOC),random,часта,0
+13816,4611,195802,Observation Skills,Intelligence programs,random,часта,0
+13818,17400,21476,SharePoint Online,Interface Definition Studies,random,часта,0
+13819,2642,231655,Budget Development,Material tracking system,random,часта,0
+13823,14676,322700,Gage R&R,Record keeping and report preparation,random,часта,0
+13825,16155,59240,Network concepts,Crop scouting,random,часта,0
+13826,10129,215485,Manual therapy,Lean operational practices,random,часта,0
+13828,3700,284354,Tablets,CARF/COMAR/HIPPA/State compliance regulations,random,часта,0
+13834,13960,218320,Limited Supervision,Complexity PAT,random,часта,0
+13840,20507,77542,Data centre servers,Unruly children interaction,random,часта,0
+13846,16628,255474,Real Estate Contracts,New Customer prospecting and ability to demonstrate “hunter” attitude,random,часта,0
+13853,9334,304427,Fire drills,Product Walkoffs,random,часта,0
+13858,5616,143265,User Interface Design,Factory Planner,random,часта,0
+13868,20309,378249,Planning & Scheduling,Allergic rhinitis,random,часта,0
+13870,19833,177766,gangways,Highrisk obstetrical care,random,часта,0
+13875,19627,322370,Astronomy,Recognition Ceremonies,random,часта,1
+13876,7399,409395,5G,Accessory Removal,random,часта,0
+13882,20337,52341,Perinatal Care,Performing under Stressful Conditions,random,часта,0
+13884,13264,395238,Anaphylaxis,Administering support to operations,random,часта,0
+13885,8525,406126,Policies & Procedures,US FDA cGMP,random,часта,0
+13891,203972,159782,JCT Design & Build Projects,Cylindrical 3D scanner,random,рідкісна,0
+13895,283596,289396,Carrying heavy items,Planning and Management,random,рідкісна,0
+13896,137109,368077,Evidence Summary,Statistical Experimental Design,random,рідкісна,0
+13902,323831,313730,Refreshment setup,Board Meeting Organization,random,рідкісна,0
+13903,178734,403542,Hiring & onboarding,ACI 350,random,рідкісна,0
+13904,32293,150901,Rope Access,Firewall Configuration Analysis,random,рідкісна,0
+13907,408994,50058,Vector/CANoe,Structural Load Calculations,random,рідкісна,0
+13912,135436,124209,Estuarine Habitats,Direct Primary Care,random,рідкісна,0
+13916,157351,86473,Frame damage inspection,Vehicle movement,random,рідкісна,0
+13917,410280,334991,Verbal Redirection,RMA report creation,random,рідкісна,0
+13919,280361,159226,Payroll Procedures Knowledge,FTTH Deployment,random,рідкісна,0
+13922,330468,38297,Resolution methodologies,Submittal creation,random,рідкісна,0
+13923,318587,262372,Quote Processing,Occasional lifting/moving of patients,random,рідкісна,0
+13924,205163,254995,Joint measurements,Client journey optimization,random,рідкісна,0
+13927,359156,214748,Software interoperability,Leadership in nursing process organizational processes and systems,random,рідкісна,0
+13928,201258,139871,IP video surveillance systems,Experience managing remote teams,random,рідкісна,0
+13929,354596,240133,Simple Linux Utility for Resource Management (SLURM),Microblaze Processors,random,рідкісна,0
+13935,392134,74653,Timecard processing,Understanding Policies and Procedures,random,рідкісна,0
+13937,94540,121136,SCIF maintenance,Effective assignment of team members to project tasks,random,рідкісна,0
+13938,392730,246927,TISGRABBER,Motor control troubleshooting,random,рідкісна,0
+13945,393355,108904,Tool Charts,Cash Flow Forecasts,random,рідкісна,0
+13948,342155,313099,SAN fabric,Pseudo Code,random,рідкісна,0
+13951,206081,296596,Cone placement,Preliminary notices,random,рідкісна,0
+13952,344656,399460,School District and County Board of Education Liaison,Trial Technology Coordination,random,рідкісна,0
+13961,34774,155292,Nonconforming Material,Food production line,random,рідкісна,0
+13964,237340,10613,Meeting Request/Package,ModelBased Engineering,random,рідкісна,0
+13966,341158,401900,Sales integrity,Ultrasound guided central venous catheter placement,random,рідкісна,0
+13972,354487,101558,ASME/ANSI Y14 drafting standards,Single Source,random,рідкісна,0
+13973,279191,12962,Patient rights and holding,Cleaning the front end of the store,random,рідкісна,0
+13980,322104,398102,Biamp control systems,Travel capability,random,рідкісна,0
+13982,176293,394512,Hepatic medicine,Tracheostomy and Ventilator Training,random,рідкісна,0
+13985,206800,132366,Kiln and mill operations,Development Layouts,random,рідкісна,0
+13987,74977,409999,Bilingual English/Keres Tewa Tiwa Towa Zuni or Navajo,Venous blood draw,random,рідкісна,0
+13993,332983,210189,Revenue Operations & Strategy,Knowledge of SQL/NoSQL,random,рідкісна,0
+13995,244270,269188,Mobile ultrasound,Oracle JDE Support,random,рідкісна,0
+14006,352282,175754,SharePoint (Engage Plus),Heavy duty vehicle maintenance,random,рідкісна,0
+14008,239011,186208,Merger Conversions,Illness Plans,random,рідкісна,0
+14016,42615,259268,Project history,Notify Team Manager to obtain additional information or resources,random,рідкісна,0
+14021,231113,321639,Material Demonstrations,Real estate transaction activities,random,рідкісна,0
+14025,272751,227422,Change Request (CR),Communication with diverse demographics,random,рідкісна,0
+14027,49868,305786,Personal strengths,Proficiency in ERP systems,random,рідкісна,0
+14028,70223,301035,Public Service Loan Forgiveness Partner,Procedure books,random,рідкісна,0
+14029,102429,64825,DD254s,Knowledge of tools and equipment,random,рідкісна,1
+14035,83821,110263,Internal and External Customer Satisfaction,Standards of Care Adherence,random,рідкісна,0
+14037,59009,115604,Schoolage children,Document Control Management Software,random,рідкісна,0
+14038,423668,261123,Writing/storytelling,Claims Examination,random,рідкісна,0
+14047,278291,9111,Patient Education Instruction Handouts,Chart of Accounts,random,рідкісна,0
+14054,224811,334995,Machine Component Design Improvements,RMA shortfalls,random,рідкісна,0
+14060,411579,98282,Violence Against Women Reauthorization Act (VAWA) of 2013,Waste Storage,random,рідкісна,0
+14064,226669,104191,Maintenance of specific sport equipment,Social Service Personnel,random,рідкісна,0
+14074,84326,125750,Intelligent Automation,Dimensional and material test equipment,random,рідкісна,0
+14078,123057,77154,Discharge Letter Writing,Red/Blue/Purple team assessments,random,рідкісна,0
+14080,43718,308781,Training solutions,Bridge erection & demolition,random,рідкісна,0
+14083,213068,184224,Language: Java,Cost/Inventory,random,рідкісна,0
+14088,269043,184390,Oracle database 19c,I5 Method,random,рідкісна,0
+14093,302750,283270,Building maintenance operations,Cart stocking,random,рідкісна,0
+14094,329558,57696,Basic parts knowledge,Generative AI Systems,random,рідкісна,0
+14095,349679,331456,Associate Safety,Basic Cardiac Arrhythmia,random,рідкісна,0
+14096,166518,8887,Google Meets,ProjectWise,random,рідкісна,0
+14101,67934,121429,Qualitative Skills,Effective Sourcing Strategies,random,рідкісна,0
+14103,219640,366156,Lifts positions pushes and/or transfers patients,Standard portions and quality,random,рідкісна,0
+14109,195919,211739,Intensive Intervention,Laboratory results recording,random,рідкісна,0
+14115,303046,377013,Production Cell Supervision,Supplies Supervision,random,рідкісна,0
+14117,376264,384309,Supervision of Paraprofessionals,Team Member Participation,random,рідкісна,0
+14122,218428,364184,Complex information clarification,SPUFI,random,рідкісна,0
+14124,286099,128109,Phone call interview,END equipment calibration,random,рідкісна,0
+14128,364970,320738,Staff directing,Bilingual (English Chinese Vietnamese Spanish),random,рідкісна,0
+14132,72882,176922,Minor trauma procedures,High finger dexterity,random,рідкісна,0
+14136,392211,391723,Advance analytics,Ticket to Ride,random,рідкісна,0
+14140,168737,317537,Grid Technologies,Quality patient outcomes,random,рідкісна,0
+14144,89851,372576,Housing applications,Strong relationships with children families and community,random,рідкісна,0
+14146,189897,402542,Industrial supervisory experience in melting or manufacturing operations,Understanding of earned and paid media,random,рідкісна,0
+14149,291861,39165,Policy and procedure support,Employee Referrals,random,рідкісна,0
+14153,71117,416902,Prospectus,46 Case Load/PPD,random,рідкісна,0
+14159,235850,145897,Collision Theory,Federal and Atlantic state environmental regulations,random,рідкісна,0
+14168,30255,387320,Registered Mental Health Nurse (RMN),Telecom Invoice Coding and Approval,random,рідкісна,0
+14172,275496,200553,Part Drawing,In vivo mouse cancer immunotherapy models,random,рідкісна,1
+14178,363733,16764,Sports and Recreation,PCCN,random,рідкісна,0
+14179,263093,337300,Offering / Product Creation,RSA Adaptive Authentication,random,рідкісна,0
+14180,65304,232977,Clinical resource provision,Commercial Operations Management,random,рідкісна,0
+14181,104813,231993,Facility operation,Mathnasium Method,random,рідкісна,0

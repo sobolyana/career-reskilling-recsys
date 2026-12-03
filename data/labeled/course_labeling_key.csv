@@ -1,0 +1,161 @@
+№,split,freq,skill,n_vac,course_idx,rank,sim
+1,control,рідкісна,Member assessment,3,865,1,0.5116255283355713
+2,control,рідкісна,Cash Flow Projections,4,2468,1,0.49470627307891846
+3,control,часта,Transportation,38,1446,1,0.48397231101989746
+4,tuning,рідкісна,Records management,4,460,1,0.5244464874267578
+5,tuning,часта,Prescriptive Authority,10,2236,1,0.34281882643699646
+6,control,рідкісна,HSD or GED,3,3259,1,0.3301623463630676
+7,control,часта,Controls,10,90,1,0.39382076263427734
+8,tuning,рідкісна,PPM,3,1078,1,0.2639159560203552
+9,control,рідкісна,Eventbrite,3,1619,1,0.3052038252353668
+10,control,часта,Safety Compliance,31,2090,1,0.5822688341140747
+11,tuning,часта,EvidenceBased Practice,80,1955,1,0.5603867173194885
+12,control,часта,Product Knowledge,48,1078,1,0.4838859438896179
+13,control,рідкісна,Relocation Assistance,6,3051,1,0.2782157063484192
+14,control,часта,Kinesiology,10,2659,1,0.485809862613678
+15,control,рідкісна,Full Driving License,3,1080,1,0.31810447573661804
+16,control,часта,Sales Strategy,17,1413,1,0.7127780914306641
+17,tuning,рідкісна,Counselor portal,4,2788,1,0.3735887110233307
+18,tuning,часта,Flexible hours,25,504,1,0.3603349030017853
+19,tuning,часта,DevOps,32,1960,1,0.6175262928009033
+20,tuning,рідкісна,Staff Scheduling,6,1834,1,0.5418545007705688
+21,control,часта,Reliable transportation,31,1446,1,0.39377227425575256
+22,tuning,часта,RN experience,18,2927,1,0.4729890525341034
+23,tuning,часта,Certification,27,2770,1,0.4901384711265564
+24,tuning,часта,Staff management,21,2263,1,0.5582836270332336
+25,control,рідкісна,Concur,3,1691,1,0.17558644711971283
+26,tuning,рідкісна,Scrub Nurse,6,1585,1,0.39994919300079346
+27,control,рідкісна,Traffic Engineering,7,2033,1,0.5660402178764343
+28,tuning,рідкісна,403(b) Retirement Plan,3,2271,1,0.21421389281749725
+29,control,рідкісна,Influencing,9,1515,1,0.5586774349212646
+30,control,рідкісна,Multiple Project Management,4,2715,1,0.6086546778678894
+31,tuning,рідкісна,Health Screening,4,684,1,0.6591430902481079
+32,tuning,рідкісна,Legal insurance,3,1676,1,0.45550626516342163
+33,tuning,рідкісна,Health Savings Accounts,4,26,1,0.461365282535553
+34,control,рідкісна,Sales & Use Tax,3,2985,1,0.5428060293197632
+35,control,рідкісна,Vacation/PTO,4,583,1,0.3489919900894165
+36,control,рідкісна,Ability to Lift,9,2718,1,0.38503631949424744
+37,control,рідкісна,Front of House Supervision,4,3154,1,0.40855494141578674
+38,control,рідкісна,Construction Costs,4,626,1,0.6173784136772156
+39,tuning,часта,Professional Demeanor,11,605,1,0.4969846308231354
+40,control,рідкісна,Managerial experience,6,140,1,0.5445361733436584
+41,tuning,часта,Systems Engineering,33,628,1,0.7068248987197876
+42,tuning,часта,Vision,89,3405,1,0.5255424976348877
+43,tuning,рідкісна,Hardware integration,3,1034,1,0.5530492663383484
+44,control,рідкісна,Test Driven Development,4,2644,1,0.6427470445632935
+45,control,часта,Operations,41,800,1,0.4920806288719177
+46,tuning,часта,Patient care,722,1585,1,0.5732492804527283
+47,control,часта,Project Delivery,11,2902,1,0.48967671394348145
+48,control,рідкісна,Food Handlers Certification,3,1005,1,0.4615524113178253
+49,control,часта,Event Management,13,954,1,0.43363550305366516
+50,control,рідкісна,Google Ads,7,339,1,0.5979623198509216
+51,tuning,часта,Architecture,21,637,1,0.6140944957733154
+52,tuning,рідкісна,CRM systems,9,3302,1,0.5659411549568176
+53,control,часта,Counseling,32,1099,1,0.4613938331604004
+54,tuning,рідкісна,Pediatric,6,2158,1,0.4634400010108948
+55,control,часта,Product development,22,2053,1,0.7538427114486694
+56,tuning,часта,Home Health Experience,13,1137,1,0.6059534549713135
+57,tuning,рідкісна,Wireless Sales Experience,3,1177,1,0.4303417205810547
+58,tuning,рідкісна,CMMS,7,2279,1,0.3680759370326996
+59,control,рідкісна,Companypaid life insurance,3,26,1,0.3376297056674957
+60,tuning,часта,Java,101,540,1,0.6623656153678894
+61,tuning,часта,Commercial construction,18,177,1,0.47949907183647156
+62,control,часта,Career Growth,13,2584,1,0.6641706824302673
+63,tuning,рідкісна,Shift differentials,3,1406,1,0.3468703031539917
+64,control,рідкісна,Safe Alcohol Service Training,8,1154,1,0.42763176560401917
+65,tuning,рідкісна,Event Coordination,5,954,1,0.37409910559654236
+66,tuning,рідкісна,Prep Sheets,5,184,1,0.37541690468788147
+67,control,рідкісна,Ability to work flexible schedule,3,504,1,0.6032863855361938
+68,tuning,часта,Occupational Health,17,2288,1,0.4072204530239105
+69,tuning,рідкісна,Deescalation Skills,3,1043,1,0.4460250437259674
+70,tuning,рідкісна,Motivational Interviewing,8,2930,1,0.5234302282333374
+71,control,рідкісна,Project Team,3,219,1,0.5862262845039368
+72,tuning,часта,Tuition reimbursement,120,2445,1,0.3058215379714966
+73,tuning,часта,Monitor cash levels,13,1197,1,0.390687495470047
+74,tuning,часта,Group Therapy,35,766,1,0.4211616814136505
+75,control,рідкісна,ITAR,5,2016,1,0.24541617929935455
+76,tuning,часта,Data Visualization,33,2837,1,0.714314341545105
+77,control,часта,Physical work,14,1820,1,0.48839056491851807
+78,control,часта,English Language,18,1115,1,0.47850480675697327
+79,control,часта,Benefits,36,2104,1,0.3667990565299988
+80,control,часта,Employee Relations,30,96,1,0.46072933077812195
+81,control,часта,Food Production,22,1005,1,0.6274013519287109
+82,control,часта,Sense of Urgency,12,1169,1,0.3770729601383209
+83,control,рідкісна,Project Cost Management,3,1926,1,0.7119930386543274
+84,tuning,рідкісна,Holiday bonus,3,582,1,0.2682133913040161
+85,control,часта,Employee Training,24,485,1,0.5079344511032104
+86,tuning,часта,Restaurant operations,21,3363,1,0.4751724600791931
+87,control,часта,Requirements gathering,27,2972,1,0.6520269513130188
+88,control,часта,Closing Deals,10,980,1,0.35872402787208557
+89,control,рідкісна,Clerical support,4,2008,1,0.41193243861198425
+90,control,рідкісна,Certified Public Accountant,4,2111,1,0.5048962831497192
+91,control,часта,Life Insurance,153,1998,1,0.40214473009109497
+92,tuning,рідкісна,Cognitivebehavioral therapy,4,2357,1,0.5045533180236816
+93,tuning,часта,Diversity,93,3187,1,0.5154125690460205
+94,tuning,рідкісна,Spring Boot,8,270,1,0.5161281824111938
+95,tuning,часта,Recruiting,48,839,1,0.5427578091621399
+96,tuning,рідкісна,Apartment Maintenance,4,2982,1,0.4276871085166931
+97,tuning,часта,Travel Nursing,37,2890,1,0.48932161927223206
+98,control,часта,Event Planning,37,2307,1,0.41784656047821045
+99,tuning,часта,Dialectical Behavior Therapy (DBT),12,2357,1,0.4511168897151947
+100,control,часта,Commitment,13,2556,1,0.3461334705352783
+101,tuning,часта,Data Warehousing,11,3049,1,0.6424933075904846
+102,tuning,часта,Continuous learning,11,56,1,0.4839012622833252
+103,tuning,рідкісна,Client Assessments,6,865,1,0.5275281071662903
+104,tuning,часта,Agile Practices,20,492,1,0.681037187576294
+105,tuning,рідкісна,Strong attention to detail,6,211,1,0.3734155595302582
+106,tuning,рідкісна,System Programming,3,2269,1,0.5991212129592896
+107,control,рідкісна,Estimating Software,3,3185,1,0.47728148102760315
+108,control,часта,Commissioning,19,291,1,0.35050252079963684
+109,tuning,часта,Unix,14,902,1,0.668942391872406
+110,tuning,часта,Passion,11,1169,1,0.40784940123558044
+111,tuning,часта,Criminal background check,34,1080,1,0.5633004903793335
+112,tuning,рідкісна,Policy compliance,9,1411,1,0.4377012550830841
+113,control,часта,Equity,24,330,1,0.43730422854423523
+114,tuning,рідкісна,Hybrid Work,3,1900,1,0.3550204336643219
+115,control,рідкісна,Disability Coverage,5,2271,1,0.46928471326828003
+116,tuning,рідкісна,Laboratory Tests,7,911,1,0.5126833915710449
+117,tuning,часта,Security,36,3220,1,0.5868334770202637
+118,control,часта,Bachelor's Degree in Engineering,11,1564,1,0.49636879563331604
+119,control,рідкісна,Design Plans,3,3074,1,0.5321984887123108
+120,control,часта,High school diploma,438,685,1,0.3506275713443756
+121,tuning,рідкісна,Laboratory and diagnostic testing,3,911,1,0.4637684226036072
+122,tuning,рідкісна,Industry best practices,3,553,1,0.4533657729625702
+123,control,рідкісна,Construction science,3,177,1,0.5880396366119385
+124,tuning,рідкісна,DevSecOps,8,1960,1,0.3632965087890625
+125,tuning,часта,Cloud Computing,47,1235,1,0.6990225911140442
+126,tuning,часта,Clean Driving Record,21,2033,1,0.2717745006084442
+127,control,часта,Safety procedures,30,2090,1,0.5531290769577026
+128,tuning,рідкісна,Food quality,9,1761,1,0.5323359966278076
+129,tuning,часта,Medical Technology,46,1777,1,0.6313468217849731
+130,control,часта,Budgets,11,3150,1,0.5450581312179565
+131,control,часта,Allied Health Professional,119,2609,1,0.4722703993320465
+132,control,рідкісна,Investment Management,3,1473,1,0.6907563209533691
+133,tuning,часта,Interdisciplinary teamwork,11,1357,1,0.5272725820541382
+134,control,часта,Climbing,22,2718,1,0.32877668738365173
+135,tuning,рідкісна,Assemblies,3,49,1,0.36155766248703003
+136,control,рідкісна,Office Work,3,1837,1,0.39966872334480286
+137,control,часта,Organization Skills,16,1055,1,0.615601122379303
+138,tuning,рідкісна,Lifelong Learning,5,3246,1,0.6257683038711548
+139,tuning,рідкісна,Automotive Sales,3,1247,1,0.44482162594795227
+140,control,рідкісна,Fast food restaurant experience,3,226,1,0.4457916021347046
+141,control,рідкісна,Exercise Science,7,1270,1,0.7038273811340332
+142,tuning,часта,Personal Protective Equipment (PPE),10,1472,1,0.38522854447364807
+143,tuning,рідкісна,Endoflife care,3,2005,1,0.44906511902809143
+144,control,рідкісна,Patient transport,5,2760,1,0.5248624682426453
+145,control,рідкісна,Loan Processing,4,1528,1,0.4353967010974884
+146,tuning,часта,Percentages,13,3104,1,0.27061396837234497
+147,control,рідкісна,Motor vehicle record,3,682,1,0.31841951608657837
+148,control,рідкісна,Vehicle maintenance,9,1196,1,0.39406272768974304
+149,tuning,рідкісна,Basic nursing skills,7,1305,1,0.5718843936920166
+150,control,часта,Quality Management,28,1280,1,0.6224281787872314
+151,control,часта,DetailOriented,64,211,1,0.30100664496421814
+152,tuning,часта,Client Management,21,1009,1,0.4794410467147827
+153,control,часта,Insurance,37,1998,1,0.4172040522098541
+154,tuning,рідкісна,Bachelor's in Electrical Engineering,4,3224,1,0.5379188656806946
+155,tuning,рідкісна,Collecting payments,5,26,1,0.38696643710136414
+156,tuning,часта,Associates Degree in Nursing,16,2927,1,0.4870631694793701
+157,control,часта,ADA Compliance,15,1533,1,0.49375781416893005
+158,control,часта,PowerBI,10,399,1,0.42207884788513184
+159,control,часта,Team Leadership,196,1875,1,0.7217828631401062
+160,control,рідкісна,Sports medicine,9,285,1,0.5659095048904419
